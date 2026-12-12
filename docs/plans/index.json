@@ -1,6 +1,19 @@
 {
  "weeks": [
   {
+   "week": "2026-W51",
+   "generated": "2026-12-12",
+   "dinners": [
+    "Tarteletter",
+    "Pitapizza",
+    "Fiskefrikadeller",
+    "One pot bolognese med oksekød",
+    "Fiskeburger",
+    "Kartoffelpizza",
+    "Bolognese"
+   ]
+  },
+  {
    "week": "2026-W50",
    "generated": "2026-12-05",
    "dinners": [

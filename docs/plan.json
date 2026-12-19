@@ -1,8 +1,8 @@
 {
  "schema": "tmtl-meal-planner/plan@1",
  "store": "bilkatogo",
- "week": "2026-W51",
- "generated": "2026-12-12",
+ "week": "2026-W52",
+ "generated": "2026-12-19",
  "persons": 4,
  "cart_url": "https://www.bilkatogo.dk/kurv",
  "minimum_order": 500.0,
@@ -13,6 +13,615 @@
  "days": [
   {
    "day": "Mandag",
+   "options": [
+    {
+     "id": "aftensmad/fiskeretter/fiskefrikadeller",
+     "name": "Fiskefrikadeller",
+     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/fiskeretter/fiskefrikadeller/",
+     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:ca2c5d9a-9996-4350-94df-7403ee06c215",
+     "time": "30 min",
+     "minutes": 30,
+     "source": "Ugens madplan",
+     "kid": 3,
+     "family": "fisk",
+     "cost": 137.0,
+     "offer_share": 0.17,
+     "products": [
+      {
+       "id": "38018",
+       "name": "Dild",
+       "size": "1 stk",
+       "price": 10.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "79955",
+       "name": "Rapsolie",
+       "size": "1 l",
+       "price": 19.09,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      },
+      {
+       "id": "111016",
+       "name": "Mayonnaise",
+       "size": "400 g",
+       "price": 13.25,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "111003",
+       "name": "Sød fransk sennep",
+       "size": "400 g",
+       "price": 10.5,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      },
+      {
+       "id": "85163",
+       "name": "Creme fraiche 18% fedt øko",
+       "size": "200 g",
+       "price": 13.75,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "16868",
+       "name": "Fint salt m. jod",
+       "size": "1 kg",
+       "price": 5.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      },
+      {
+       "id": "93861",
+       "name": "Stødt sort peber",
+       "size": "65 g",
+       "price": 12.25,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      },
+      {
+       "id": "63861",
+       "name": "Karry",
+       "size": "90 g",
+       "price": 6.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      },
+      {
+       "id": "38636",
+       "name": "Citron",
+       "size": "1 stk",
+       "price": 5.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "18309",
+       "name": "Løg øko",
+       "size": "750 g",
+       "price": 14.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "37982",
+       "name": "Gulerødder øko",
+       "size": "1 kg",
+       "price": 15.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "110606",
+       "name": "Syltede agurker",
+       "size": "190 g",
+       "price": 20.0,
+       "qty": 1,
+       "offer": "Tilbud, før 24,95 kr",
+       "pantry": false,
+       "before": 24.95
+      },
+      {
+       "id": "37953",
+       "name": "Rødbeder øko",
+       "size": "1 kg",
+       "price": 14.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "18379",
+       "name": "Æbler",
+       "size": "1 stk",
+       "price": 2.75,
+       "qty": 1,
+       "offer": "Mix 10 for 25,00",
+       "pantry": false,
+       "multi": {
+        "n": 10,
+        "total": 25.0
+       }
+      },
+      {
+       "id": "170888",
+       "name": "Rosiner øko",
+       "size": "250 g",
+       "price": 16.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "93865",
+       "name": "Solsikkekerner",
+       "size": "400 g",
+       "price": 13.25,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      }
+     ],
+     "ingredients": [
+      "1 pakke fiskefars",
+      "Lidt ekstra frisk dild",
+      "3 spsk. olie til stegning",
+      "3 spsk. mayonnaise",
+      "1 spsk. sød sennep",
+      "3 spsk. creme fraiche",
+      "Salt og peber",
+      "1 tsk. karry",
+      "1 spsk. citronsaft",
+      "1 løg",
+      "1 gulerod",
+      "1 håndfuld pickles",
+      "3 gulerødder",
+      "1 rødbede",
+      "1 æble",
+      "1 håndfuld rosiner",
+      "1 håndfuld solsikkekerner",
+      "Lidt citronsaft",
+      "Servér evt. med rugbrød, citron og frisk dild"
+     ],
+     "score": 11.14,
+     "saving": 4.95,
+     "offer_count": 2
+    },
+    {
+     "id": "aftensmad/fiskeretter/fiske-tacos",
+     "name": "Fiske tacos",
+     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/fiskeretter/fiske-tacos/",
+     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:142d7931-1c98-4ab7-a386-5b4ce8e27811",
+     "time": "25 min",
+     "minutes": 25,
+     "source": "Ugens madplan",
+     "kid": 3,
+     "family": "fisk",
+     "cost": 247.85,
+     "offer_share": 0.08,
+     "products": [
+      {
+       "id": "174722",
+       "name": "Teriyaki sauce",
+       "size": "150 ml",
+       "price": 15.5,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "106000",
+       "name": "Sojasauce",
+       "size": "260 ml",
+       "price": 11.25,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "44966",
+       "name": "Mukimamebønner øko",
+       "size": "300 g",
+       "price": 22.25,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "106017",
+       "name": "Chilimayonnaise",
+       "size": "210 g",
+       "price": 14.95,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "125897",
+       "name": "Radiser",
+       "size": "150 g",
+       "price": 9.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "179001",
+       "name": "Tortillas små",
+       "size": "160 g",
+       "price": 18.95,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "17373",
+       "name": "Lys sirup",
+       "size": "750 g",
+       "price": 20.95,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "18374",
+       "name": "Limefrugt",
+       "size": "1 stk",
+       "price": 3.5,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "39426",
+       "name": "Ingefær øko",
+       "size": "200 g",
+       "price": 15.5,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "63865",
+       "name": "Stødt sort peber",
+       "size": "100 g",
+       "price": 9.25,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      },
+      {
+       "id": "88360",
+       "name": "Sesamfrø",
+       "size": "150 g",
+       "price": 14.25,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "41800",
+       "name": "Spidskål",
+       "size": "1 stk",
+       "price": 15.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "37982",
+       "name": "Gulerødder øko",
+       "size": "1 kg",
+       "price": 15.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "61090",
+       "name": "Agurk øko",
+       "size": "1 stk",
+       "price": 12.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "51128",
+       "name": "Koriander øko",
+       "size": "1 stk",
+       "price": 17.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "117123",
+       "name": "Syltede rødløg",
+       "size": "115 g",
+       "price": 19.75,
+       "qty": 1,
+       "offer": "Tilbud, før 20,84 kr",
+       "pantry": false,
+       "before": 20.84
+      },
+      {
+       "id": "129946",
+       "name": "Hvidløg øko",
+       "size": "100 g",
+       "price": 13.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "18359",
+       "name": "Forårsløg i bundt",
+       "size": "1 stk",
+       "price": 10.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      }
+     ],
+     "ingredients": [
+      "300 g fersk laks",
+      "2 spsk. teriyaki",
+      "2 spsk. soyasauce",
+      "1 spsk. lys sirup",
+      "Skal fra ½ lime + 1 spsk. saft",
+      "1 fed hvidløg",
+      "1 lille stump frisk ingefær (2*2 cm)",
+      "Lidt sort peber",
+      "1 spsk. sesam",
+      "10 små tortillas pandekager",
+      "8 spsk. mayo med smag, gerne en hvidløgsmayo, chilimayo eller lignende",
+      "Forslag til grønne toppings: Spidskål, gulerødder, edamammebønner (fra frost), agurk, forårsløg, radiser, frisk koriander, syltede rødløg eller limesaft."
+     ],
+     "score": 10.96,
+     "saving": 1.09,
+     "offer_count": 1
+    },
+    {
+     "id": "aftensmad/sandwiches-pita-og-wraps/sandwiches/flaeskestegssandwich",
+     "name": "Flæskestegssandwich",
+     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/sandwiches-pita-og-wraps/sandwiches/flaeskestegssandwich/",
+     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:bc34816f-e274-4547-a6d1-f78eafccd8cc",
+     "time": "20 min",
+     "minutes": 20,
+     "source": "Ugens madplan",
+     "kid": 2,
+     "family": "dansk",
+     "cost": 93.2,
+     "offer_share": 0.03,
+     "products": [
+      {
+       "id": "103715",
+       "name": "Brioche burgerbolle",
+       "size": "200 g",
+       "price": 23.25,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "18364",
+       "name": "Agurk",
+       "size": "1 stk",
+       "price": 10.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "93625",
+       "name": "Syltede cornichoner",
+       "size": "190 g",
+       "price": 11.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "18323",
+       "name": "Gulerødder",
+       "size": "1 kg",
+       "price": 12.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "18379",
+       "name": "Æbler",
+       "size": "1 stk",
+       "price": 2.75,
+       "qty": 1,
+       "offer": "Mix 10 for 25,00",
+       "pantry": false,
+       "multi": {
+        "n": 10,
+        "total": 25.0
+       }
+      },
+      {
+       "id": "79955",
+       "name": "Rapsolie",
+       "size": "1 l",
+       "price": 19.09,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      },
+      {
+       "id": "162716",
+       "name": "Æbleeddike øko",
+       "size": "250 ml",
+       "price": 25.75,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      },
+      {
+       "id": "17373",
+       "name": "Lys sirup",
+       "size": "750 g",
+       "price": 20.95,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "111003",
+       "name": "Sød fransk sennep",
+       "size": "400 g",
+       "price": 10.5,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      },
+      {
+       "id": "111016",
+       "name": "Mayonnaise",
+       "size": "400 g",
+       "price": 13.25,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "16868",
+       "name": "Fint salt m. jod",
+       "size": "1 kg",
+       "price": 5.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      },
+      {
+       "id": "93861",
+       "name": "Stødt sort peber",
+       "size": "65 g",
+       "price": 12.25,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      }
+     ],
+     "ingredients": [
+      "6 skiver flæskesteg , tilberedt",
+      "6 burgerboller eller sandwichbrød",
+      "½ agurk",
+      "1 håndfuld cornichoner",
+      "1/4 lilla spidskål",
+      "2 store gulerødder",
+      "1 lille æble",
+      "3 spsk. olie",
+      "2 spsk. æbleeddike",
+      "lidt salt og peber",
+      "1 tsk. lys sirup",
+      "1 god tsk. sød sennep",
+      "3 spsk. sød sennep",
+      "4 store spsk. mayonnaise",
+      "lidt salt og peber",
+      "2 spsk. æbleeddike"
+     ],
+     "score": 7.86,
+     "saving": 0.0,
+     "offer_count": 1
+    },
+    {
+     "id": "aftensmad/sandwiches-pita-og-wraps/pita/kartoffelwrap",
+     "name": "Kartoffelwrap",
+     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/sandwiches-pita-og-wraps/pita/kartoffelwrap/",
+     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fit,q_auto,f_auto,e_sharpen:1/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:339eba53-a3c8-44d1-bddd-0ed80939b351",
+     "time": "30 min",
+     "minutes": 30,
+     "source": "Bilka opskrifter",
+     "kid": 2,
+     "family": "tex-mex",
+     "cost": 46.85,
+     "offer_share": 0.0,
+     "products": [
+      {
+       "id": "140787",
+       "name": "Revet mozzarella 22% fedt",
+       "size": "200 g",
+       "price": 14.35,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "85235",
+       "name": "Basilikumspesto",
+       "size": "190 g",
+       "price": 11.5,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "50956",
+       "name": "Rucola salat øko",
+       "size": "75 g",
+       "price": 10.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "138030",
+       "name": "Rødløg",
+       "size": "500 g",
+       "price": 8.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "18380",
+       "name": "Tomater",
+       "size": "1 stk",
+       "price": 3.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      }
+     ],
+     "ingredients": [
+      "Ca. 2 kartofler",
+      "1 lille håndfuld revet ost",
+      "Salt og peber",
+      "1 tsk pesto",
+      "Lidt ruccola",
+      "1/2 avocado",
+      "Lidt rødløg",
+      "1/2 tomat"
+     ],
+     "score": 7.0,
+     "saving": 0.0,
+     "offer_count": 0
+    }
+   ]
+  },
+  {
+   "day": "Tirsdag",
    "options": [
     {
      "id": "aftensmad/danske-retter/tarteletter",
@@ -156,7 +765,7 @@
      "source": "Bilka opskrifter",
      "kid": 3,
      "family": "dansk",
-     "cost": 172.81,
+     "cost": 173.4,
      "offer_share": 0.24,
      "products": [
       {
@@ -181,7 +790,7 @@
        "id": "85163",
        "name": "Creme fraiche 18% fedt øko",
        "size": "200 g",
-       "price": 13.16,
+       "price": 13.75,
        "qty": 1,
        "offer": null,
        "pantry": false
@@ -351,18 +960,27 @@
      "offer_count": 3
     },
     {
-     "id": "aftensmad/mexicanske-retter/burritos",
-     "name": "Burritos",
-     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/mexicanske-retter/burritos/",
-     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:16776e16-c0da-47ce-82ba-cc685e215418",
-     "time": "30 min",
-     "minutes": 30,
+     "id": "aftensmad/sandwiches-pita-og-wraps/pita/wraps-med-kylling",
+     "name": "Wraps med kylling",
+     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/sandwiches-pita-og-wraps/pita/wraps-med-kylling/",
+     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:88175400-79ed-4d18-be5f-2f1c0daebc99",
+     "time": "25 min",
+     "minutes": 25,
      "source": "Bilka opskrifter",
      "kid": 2,
-     "family": "tex-mex",
-     "cost": 196.86,
-     "offer_share": 0.16,
+     "family": "kylling",
+     "cost": 183.45,
+     "offer_share": 0.12,
      "products": [
+      {
+       "id": "115245",
+       "name": "Kyllingebrystfilet",
+       "size": "280 g",
+       "price": 32.95,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
       {
        "id": "17226",
        "name": "Tortillas store",
@@ -374,19 +992,19 @@
        "before": 24.95
       },
       {
-       "id": "115245",
-       "name": "Kyllingebrystfilet",
-       "size": "280 g",
-       "price": 32.95,
+       "id": "18518",
+       "name": "Icebergsalat",
+       "size": "1 stk",
+       "price": 13.0,
        "qty": 1,
        "offer": null,
        "pantry": false
       },
       {
-       "id": "51061",
-       "name": "Peberfrugter røde",
+       "id": "18364",
+       "name": "Agurk",
        "size": "1 stk",
-       "price": 9.0,
+       "price": 10.0,
        "qty": 1,
        "offer": null,
        "pantry": false
@@ -401,10 +1019,10 @@
        "pantry": false
       },
       {
-       "id": "61090",
-       "name": "Agurk øko",
-       "size": "1 stk",
-       "price": 12.0,
+       "id": "18301",
+       "name": "Modne avocadoer",
+       "size": "3 stk",
+       "price": 30.0,
        "qty": 1,
        "offer": null,
        "pantry": false
@@ -419,77 +1037,49 @@
        "pantry": false
       },
       {
-       "id": "40383",
-       "name": "Mini romainesalat",
-       "size": "1 stk",
-       "price": 15.0,
+       "id": "111016",
+       "name": "Mayonnaise",
+       "size": "400 g",
+       "price": 13.25,
        "qty": 1,
        "offer": null,
        "pantry": false
       },
       {
-       "id": "18301",
-       "name": "Modne avocadoer",
-       "size": "3 stk",
-       "price": 30.0,
+       "id": "106552",
+       "name": "Tomatketchup",
+       "size": "560 g",
+       "price": 15.5,
        "qty": 1,
        "offer": null,
        "pantry": false
       },
       {
-       "id": "51128",
-       "name": "Koriander øko",
-       "size": "1 stk",
-       "price": 17.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "85163",
-       "name": "Creme fraiche 18% fedt øko",
-       "size": "200 g",
-       "price": 13.16,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "18374",
-       "name": "Limefrugt",
-       "size": "1 stk",
-       "price": 3.5,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "17389",
-       "name": "Brun farin",
-       "size": "500 g",
-       "price": 10.0,
-       "qty": 1,
-       "offer": "Skarp pris (avisen: Sukkermarked)",
-       "pantry": false,
-       "before": 13.5
-      },
-      {
-       "id": "90178",
-       "name": "Paprika øko",
-       "size": "60 g",
-       "price": 12.89,
+       "id": "79955",
+       "name": "Rapsolie",
+       "size": "1 l",
+       "price": 19.09,
        "qty": 1,
        "offer": null,
        "pantry": true
       },
       {
-       "id": "93855",
-       "name": "Stødt koriander",
-       "size": "50 g",
-       "price": 10.25,
+       "id": "85163",
+       "name": "Creme fraiche 18% fedt øko",
+       "size": "200 g",
+       "price": 13.75,
        "qty": 1,
        "offer": null,
        "pantry": false
+      },
+      {
+       "id": "111003",
+       "name": "Sød fransk sennep",
+       "size": "400 g",
+       "price": 10.5,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
       },
       {
        "id": "16868",
@@ -501,10 +1091,28 @@
        "pantry": true
       },
       {
-       "id": "63865",
+       "id": "93861",
        "name": "Stødt sort peber",
+       "size": "65 g",
+       "price": 12.25,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      },
+      {
+       "id": "63864",
+       "name": "Sød paprika",
        "size": "100 g",
-       "price": 9.25,
+       "price": 6.75,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      },
+      {
+       "id": "93851",
+       "name": "Hvidløgspulver",
+       "size": "75 g",
+       "price": 13.5,
        "qty": 1,
        "offer": null,
        "pantry": true
@@ -517,32 +1125,40 @@
        "qty": 1,
        "offer": null,
        "pantry": false
+      },
+      {
+       "id": "93625",
+       "name": "Syltede cornichoner",
+       "size": "190 g",
+       "price": 11.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
       }
      ],
      "ingredients": [
-      "4 store tortillapandekager",
-      "1 peberfrugt",
-      "2 tomater",
-      "½ agurk",
-      "⅔ finthakket rødløg",
-      "1 hjertesalat",
-      "1-2 avocado",
-      "Lidt frisk koriander",
-      "1 dl creme fraiche",
-      "1 lime",
-      "2 store kyllingebryst",
-      "Knap 1 dl olivenolie",
-      "1 stor spsk. brun farin",
-      "1 god tsk. paprika",
-      "1/2 tsk. stødt koriander",
-      "1 god tsk. spidskommen",
-      "Saft fra 1 lime",
-      "Salt og peber",
-      "Et drys chilipulver eller lidt af en frisk chili"
+      "280 g kyllingebryst",
+      "2 spsk. olie til stegning",
+      "Lidt salt, peber og grillkrydderi",
+      "4-6 store wraps",
+      "1/2 iceberg salathoved eller hjertesalat",
+      "1 agurk",
+      "3 tomater",
+      "1 avocado",
+      "1 rødløg",
+      "1 god spsk. mayonnaise",
+      "1 lille spsk. ketchup",
+      "1 god spsk. creme fraiche",
+      "1 tsk. sød sennep",
+      "godt med salt og peber",
+      "1/2 tsk. paprika",
+      "1/2 tsk. hvidløgspulver",
+      "1 nip chilipulver",
+      "1 stor cornichon, finthakket"
      ],
-     "score": 7.62,
-     "saving": 6.45,
-     "offer_count": 2
+     "score": 7.54,
+     "saving": 2.95,
+     "offer_count": 1
     },
     {
      "id": "aftensmad/danske-retter/flaeskesteg",
@@ -551,11 +1167,11 @@
      "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:7c024b28-75f1-4cef-b45e-1e215ccaa533",
      "time": "90 min",
      "minutes": 90,
-     "source": "Bilka opskrifter",
+     "source": "Ugens madplan",
      "kid": 2,
      "family": "dansk",
-     "cost": 125.4,
-     "offer_share": 0.12,
+     "cost": 131.4,
+     "offer_share": 0.04,
      "products": [
       {
        "id": "16868",
@@ -628,11 +1244,10 @@
        "id": "42528",
        "name": "Granatæbler",
        "size": "1 stk",
-       "price": 10.0,
+       "price": 16.0,
        "qty": 1,
-       "offer": "Skarp pris (avisen: Stort granatæble)",
-       "pantry": false,
-       "before": 16.0
+       "offer": null,
+       "pantry": false
       },
       {
        "id": "154977",
@@ -680,14 +1295,14 @@
       "Lidt salt og peber",
       "1 god spsk. sirup"
      ],
-     "score": 4.54,
-     "saving": 6.0,
-     "offer_count": 2
+     "score": 4.88,
+     "saving": 0.0,
+     "offer_count": 1
     }
    ]
   },
   {
-   "day": "Tirsdag",
+   "day": "Onsdag",
    "options": [
     {
      "id": "aftensmad/pizza/pitapizza",
@@ -699,8 +1314,8 @@
      "source": "Bilka opskrifter",
      "kid": 3,
      "family": "pizza",
-     "cost": 170.8,
-     "offer_share": 0.23,
+     "cost": 174.99,
+     "offer_share": 0.09,
      "products": [
       {
        "id": "112675",
@@ -724,10 +1339,11 @@
        "id": "105432",
        "name": "Revet mozzarella 20% fedt øko",
        "size": "140 g",
-       "price": 18.95,
+       "price": 16.0,
        "qty": 1,
-       "offer": null,
-       "pantry": false
+       "offer": "Tilbud, før 18,95 kr",
+       "pantry": false,
+       "before": 18.95
       },
       {
        "id": "81994",
@@ -814,11 +1430,10 @@
        "id": "104682",
        "name": "Saltet og tørret italiensk parmaskinke i skiver",
        "size": "70 g",
-       "price": 39.0,
+       "price": 46.14,
        "qty": 1,
-       "offer": "Tilbud, før 46,14 kr",
-       "pantry": false,
-       "before": 46.14
+       "offer": null,
+       "pantry": false
       },
       {
        "id": "135634",
@@ -844,8 +1459,686 @@
       "1 pakke pepperoni + lidt basilikum",
       "Lidt rucola + parmaskinke + cherrytomater + parmesan"
      ],
-     "score": 10.76,
-     "saving": 7.14,
+     "score": 10.48,
+     "saving": 2.95,
+     "offer_count": 1
+    },
+    {
+     "id": "aftensmad/burger/fiskeburger",
+     "name": "Fiskeburger",
+     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/burger/fiskeburger/",
+     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:1d4159da-a674-4208-bd40-52e4e6b8db88",
+     "time": "35 min",
+     "minutes": 35,
+     "source": "Bilka opskrifter",
+     "kid": 3,
+     "family": "burger",
+     "cost": 194.7,
+     "offer_share": 0.22,
+     "products": [
+      {
+       "id": "103715",
+       "name": "Brioche burgerbolle",
+       "size": "200 g",
+       "price": 23.25,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "138509",
+       "name": "Grønlandske rejer i lage",
+       "size": "170 g",
+       "price": 42.0,
+       "qty": 1,
+       "offer": "Tilbud, før 49,95 kr",
+       "pantry": false,
+       "before": 49.95
+      },
+      {
+       "id": "18518",
+       "name": "Icebergsalat",
+       "size": "1 stk",
+       "price": 13.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "61090",
+       "name": "Agurk øko",
+       "size": "1 stk",
+       "price": 12.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "38018",
+       "name": "Dild",
+       "size": "1 stk",
+       "price": 10.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "38236",
+       "name": "Rødløg øko",
+       "size": "500 g",
+       "price": 12.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "162820",
+       "name": "Lagereddike klar",
+       "size": "1 l",
+       "price": 6.75,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      },
+      {
+       "id": "81992",
+       "name": "Sukker",
+       "size": "1 kg",
+       "price": 7.5,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      },
+      {
+       "id": "63860",
+       "name": "Hele sort peber",
+       "size": "100 g",
+       "price": 10.95,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      },
+      {
+       "id": "85163",
+       "name": "Creme fraiche 18% fedt øko",
+       "size": "200 g",
+       "price": 13.75,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "111016",
+       "name": "Mayonnaise",
+       "size": "400 g",
+       "price": 13.25,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "38636",
+       "name": "Citron",
+       "size": "1 stk",
+       "price": 5.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "15200",
+       "name": "Dijonsennep",
+       "size": "370 g",
+       "price": 15.5,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "16868",
+       "name": "Fint salt m. jod",
+       "size": "1 kg",
+       "price": 5.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      },
+      {
+       "id": "93861",
+       "name": "Stødt sort peber",
+       "size": "65 g",
+       "price": 12.25,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      },
+      {
+       "id": "37998",
+       "name": "Purløg",
+       "size": "1 stk",
+       "price": 10.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "93625",
+       "name": "Syltede cornichoner",
+       "size": "190 g",
+       "price": 11.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "125887",
+       "name": "Økologiske æg S",
+       "size": "4 stk",
+       "price": 13.95,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "93864",
+       "name": "Paprika",
+       "size": "55 g",
+       "price": 15.25,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      },
+      {
+       "id": "17010",
+       "name": "Hvedemel",
+       "size": "2 kg",
+       "price": 9.95,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      },
+      {
+       "id": "79955",
+       "name": "Rapsolie",
+       "size": "1 l",
+       "price": 19.09,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      }
+     ],
+     "ingredients": [
+      "8 burgerboller",
+      "8 salatblade",
+      "1 agurk",
+      "200 rejer (i lage)",
+      "Lidt frisk dild",
+      "1 stort rødløg",
+      "1,5 dl eddike",
+      "0,5-1 dl vand",
+      "1/2 dl sukker",
+      "Evt. 1 tsk. peberkorn",
+      "1 dl creme fraiche",
+      "3 spsk. mayonnaise",
+      "1 spsk. citronsaft",
+      "1 tsk. sennep",
+      "1/2 tsk. salt + lidt peber",
+      "1 god håndfuld frisk dild, hakket",
+      "1 spsk. hakket purløg",
+      "1 spsk. hakket cornichoner",
+      "600-800 g torskeloins eller rødspættefileter",
+      "2 æg",
+      "1 dl pankorasp",
+      "Salt og peber",
+      "1 spsk. paprika",
+      "½ dl hvedemel",
+      "1 dl olie til stegning"
+     ],
+     "score": 10.24,
+     "saving": 7.95,
+     "offer_count": 1
+    },
+    {
+     "id": "aftensmad/mexicanske-retter/burritos",
+     "name": "Burritos",
+     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/mexicanske-retter/burritos/",
+     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:16776e16-c0da-47ce-82ba-cc685e215418",
+     "time": "30 min",
+     "minutes": 30,
+     "source": "Bilka opskrifter",
+     "kid": 2,
+     "family": "tex-mex",
+     "cost": 201.95,
+     "offer_share": 0.11,
+     "products": [
+      {
+       "id": "17226",
+       "name": "Tortillas store",
+       "size": "6 x 61.83 g",
+       "price": 22.0,
+       "qty": 1,
+       "offer": "Tilbud, før 24,95 kr",
+       "pantry": false,
+       "before": 24.95
+      },
+      {
+       "id": "115245",
+       "name": "Kyllingebrystfilet",
+       "size": "280 g",
+       "price": 32.95,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "51061",
+       "name": "Peberfrugter røde",
+       "size": "1 stk",
+       "price": 9.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "18380",
+       "name": "Tomater",
+       "size": "1 stk",
+       "price": 3.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "61090",
+       "name": "Agurk øko",
+       "size": "1 stk",
+       "price": 12.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "138030",
+       "name": "Rødløg",
+       "size": "500 g",
+       "price": 8.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "40383",
+       "name": "Mini romainesalat",
+       "size": "1 stk",
+       "price": 16.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "18301",
+       "name": "Modne avocadoer",
+       "size": "3 stk",
+       "price": 30.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "51128",
+       "name": "Koriander øko",
+       "size": "1 stk",
+       "price": 17.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "85163",
+       "name": "Creme fraiche 18% fedt øko",
+       "size": "200 g",
+       "price": 13.75,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "18374",
+       "name": "Limefrugt",
+       "size": "1 stk",
+       "price": 3.5,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "17389",
+       "name": "Brun farin",
+       "size": "500 g",
+       "price": 13.5,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "90178",
+       "name": "Paprika øko",
+       "size": "60 g",
+       "price": 12.89,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      },
+      {
+       "id": "93855",
+       "name": "Stødt koriander",
+       "size": "50 g",
+       "price": 10.25,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "16868",
+       "name": "Fint salt m. jod",
+       "size": "1 kg",
+       "price": 5.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      },
+      {
+       "id": "63865",
+       "name": "Stødt sort peber",
+       "size": "100 g",
+       "price": 9.25,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      },
+      {
+       "id": "174750",
+       "name": "Chilipulver",
+       "size": "60 g",
+       "price": 11.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      }
+     ],
+     "ingredients": [
+      "4 store tortillapandekager",
+      "1 peberfrugt",
+      "2 tomater",
+      "½ agurk",
+      "⅔ finthakket rødløg",
+      "1 hjertesalat",
+      "1-2 avocado",
+      "Lidt frisk koriander",
+      "1 dl creme fraiche",
+      "1 lime",
+      "2 store kyllingebryst",
+      "Knap 1 dl olivenolie",
+      "1 stor spsk. brun farin",
+      "1 god tsk. paprika",
+      "1/2 tsk. stødt koriander",
+      "1 god tsk. spidskommen",
+      "Saft fra 1 lime",
+      "Salt og peber",
+      "Et drys chilipulver eller lidt af en frisk chili"
+     ],
+     "score": 7.52,
+     "saving": 2.95,
+     "offer_count": 1
+    },
+    {
+     "id": "aftensmad/pastaretter/gnocchi-med-salsiccia",
+     "name": "Gnocchi med salsiccia",
+     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/pastaretter/gnocchi-med-salsiccia/",
+     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:a375713e-4bd8-436d-893a-051115153668",
+     "time": "20 min",
+     "minutes": 20,
+     "source": "Bilka opskrifter",
+     "kid": 1,
+     "family": "pasta",
+     "cost": 104.15,
+     "offer_share": 0.1,
+     "products": [
+      {
+       "id": "142264",
+       "name": "Gnocchi",
+       "size": "500 g",
+       "price": 17.25,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "40189",
+       "name": "Broccoli øko",
+       "size": "1 stk",
+       "price": 18.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "129946",
+       "name": "Hvidløg øko",
+       "size": "100 g",
+       "price": 13.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "89526",
+       "name": "Haricots verts øko",
+       "size": "450 g",
+       "price": 13.95,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "128867",
+       "name": "Fine ærter øko",
+       "size": "400 g",
+       "price": 13.95,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "38740",
+       "name": "Citroner øko",
+       "size": "500 g",
+       "price": 18.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "19997",
+       "name": "Naturel flødeost 25% fedt",
+       "size": "200 g",
+       "price": 10.0,
+       "qty": 1,
+       "offer": "Skarp pris (avisen: Buko fløde- eller smelteost)",
+       "pantry": false,
+       "before": 24.95
+      },
+      {
+       "id": "16868",
+       "name": "Fint salt m. jod",
+       "size": "1 kg",
+       "price": 5.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      },
+      {
+       "id": "63865",
+       "name": "Stødt sort peber",
+       "size": "100 g",
+       "price": 9.25,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      }
+     ],
+     "ingredients": [
+      "200 g salsiccia i tern",
+      "400 g gnocchi",
+      "200 g broccoli",
+      "2 fed hvidløg",
+      "150 g grønne bønner (fra frost)",
+      "150 g ærter (fra frost)",
+      "Citronskal fra 1 øko citron",
+      "150 g flødeost naturel",
+      "1,5 dl vand",
+      "Godt med salt og peber"
+     ],
+     "score": 4.5,
+     "saving": 14.95,
+     "offer_count": 1
+    }
+   ]
+  },
+  {
+   "day": "Torsdag",
+   "options": [
+    {
+     "id": "aftensmad/pastaretter/one-pot-bolognese-med-oksekoed",
+     "name": "One pot bolognese med oksekød",
+     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/pastaretter/one-pot-bolognese-med-oksekoed/",
+     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fit,q_auto,f_auto,e_sharpen:1/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:e0d0e79f-87ae-482d-98c5-8c82ef142a2d",
+     "time": "30 min",
+     "minutes": 30,
+     "source": "Bilka opskrifter",
+     "kid": 3,
+     "family": "pasta",
+     "cost": 108.89,
+     "offer_share": 0.23,
+     "products": [
+      {
+       "id": "179676",
+       "name": "Bacon i tern",
+       "size": "500 g",
+       "price": 25.0,
+       "qty": 1,
+       "offer": "Skarp pris",
+       "pantry": false,
+       "before": 47.25
+      },
+      {
+       "id": "63753",
+       "name": "Squash øko",
+       "size": "1 stk",
+       "price": 9.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "37982",
+       "name": "Gulerødder øko",
+       "size": "1 kg",
+       "price": 15.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "166050",
+       "name": "Pasta Linguine",
+       "size": "500 g",
+       "price": 17.98,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "117029",
+       "name": "Grøntsagsbouillon",
+       "size": "100 g",
+       "price": 5.5,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      },
+      {
+       "id": "119482",
+       "name": "Hakkede tomater øko",
+       "size": "400 g",
+       "price": 6.91,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "129174",
+       "name": "Basilikum",
+       "size": "1 stk",
+       "price": 10.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "129946",
+       "name": "Hvidløg øko",
+       "size": "100 g",
+       "price": 13.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "18305",
+       "name": "Løg",
+       "size": "1 kg",
+       "price": 12.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "16868",
+       "name": "Fint salt m. jod",
+       "size": "1 kg",
+       "price": 5.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      },
+      {
+       "id": "93861",
+       "name": "Stødt sort peber",
+       "size": "65 g",
+       "price": 12.25,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      }
+     ],
+     "ingredients": [
+      "500 g. Mesterhakket oksekød",
+      "1 løg",
+      "1 fed hvidløg",
+      "1 pk bacontern",
+      "250 g pasta",
+      "2 ds hakkede tomater",
+      "1 squash",
+      "2 store gulerødder",
+      "1 håndfuld frisk basilikum",
+      "Salt og peber",
+      "0,5 L grøntsagsbouillon",
+      "Forberedelsestid ca. 20 min.",
+      "Tilberedning ca. 10-15 min."
+     ],
+     "score": 10.46,
+     "saving": 22.25,
      "offer_count": 1
     },
     {
@@ -973,8 +2266,8 @@
      "source": "Bilka opskrifter",
      "kid": 2,
      "family": "kylling",
-     "cost": 265.51,
-     "offer_share": 0.11,
+     "cost": 269.1,
+     "offer_share": 0.07,
      "products": [
       {
        "id": "115245",
@@ -1016,11 +2309,10 @@
        "id": "18518",
        "name": "Icebergsalat",
        "size": "1 stk",
-       "price": 10.0,
+       "price": 13.0,
        "qty": 1,
-       "offer": "Skarp pris",
-       "pantry": false,
-       "before": 13.0
+       "offer": null,
+       "pantry": false
       },
       {
        "id": "18364",
@@ -1099,7 +2391,7 @@
        "id": "85163",
        "name": "Creme fraiche 18% fedt øko",
        "size": "200 g",
-       "price": 13.16,
+       "price": 13.75,
        "qty": 1,
        "offer": null,
        "pantry": false
@@ -1199,128 +2491,28 @@
       "1 nip chilipulver",
       "1 stor cornichon, finthakket"
      ],
-     "score": 7.52,
-     "saving": 4.09,
-     "offer_count": 2
+     "score": 7.44,
+     "saving": 1.09,
+     "offer_count": 1
     },
     {
-     "id": "aftensmad/sandwiches-pita-og-wraps/sandwiches/panini",
-     "name": "Panini",
-     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/sandwiches-pita-og-wraps/sandwiches/panini/",
-     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:07341a73-ef10-4537-8b8c-c0eefa63bbc8",
-     "time": "15-25 min",
-     "minutes": 25,
-     "source": "Ugens madplan",
+     "id": "aftensmad/danske-retter/oellebroed",
+     "name": "Øllebrød",
+     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/danske-retter/oellebroed/",
+     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:fc984f35-7cba-43a9-908a-e7150c72c51e",
+     "time": "20 min",
+     "minutes": 20,
+     "source": "Bilka opskrifter",
      "kid": 0,
      "family": "andet",
-     "cost": 109.9,
-     "offer_share": 0.18,
+     "cost": 43.15,
+     "offer_share": 0.35,
      "products": [
       {
-       "id": "155757",
-       "name": "Sandwichbrød",
+       "id": "20844",
+       "name": "Mørkt rugbrød",
        "size": "500 g",
-       "price": 22.95,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "142210",
-       "name": "Tun i olie",
-       "size": "140 g",
-       "price": 12.4,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "85235",
-       "name": "Basilikumspesto",
-       "size": "190 g",
-       "price": 11.5,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "111016",
-       "name": "Mayonnaise",
-       "size": "400 g",
-       "price": 13.25,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "18374",
-       "name": "Limefrugt",
-       "size": "1 stk",
-       "price": 3.5,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "18004",
-       "name": "Kapers",
-       "size": "60 g",
-       "price": 8.95,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "151770",
-       "name": "Sardiner i olivenolie m. citron",
-       "size": "85 g",
-       "price": 19.95,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "38236",
-       "name": "Rødløg øko",
-       "size": "500 g",
-       "price": 12.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "18380",
-       "name": "Tomater",
-       "size": "1 stk",
-       "price": 3.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "117123",
-       "name": "Syltede rødløg",
-       "size": "115 g",
-       "price": 19.75,
-       "qty": 1,
-       "offer": "Tilbud, før 20,84 kr",
-       "pantry": false,
-       "before": 20.84
-      },
-      {
-       "id": "38636",
-       "name": "Citron",
-       "size": "1 stk",
-       "price": 5.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "50956",
-       "name": "Rucola salat øko",
-       "size": "75 g",
-       "price": 10.0,
+       "price": 5.95,
        "qty": 1,
        "offer": null,
        "pantry": false
@@ -1335,229 +2527,62 @@
        "pantry": true
       },
       {
-       "id": "93861",
-       "name": "Stødt sort peber",
-       "size": "65 g",
-       "price": 12.25,
+       "id": "125823",
+       "name": "Piskefløde 38% fedt øko",
+       "size": "250 ml",
+       "price": 15.95,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "169300",
+       "name": "Pasteuriserede æggeblommer",
+       "size": "230 g",
+       "price": 15.0,
+       "qty": 1,
+       "offer": "Skarp pris",
+       "pantry": false,
+       "before": 23.25
+      },
+      {
+       "id": "40408",
+       "name": "Kongens Bryg Prima Mørkt Hvidtøl",
+       "size": "0.33 l",
+       "price": 6.25,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "81992",
+       "name": "Sukker",
+       "size": "1 kg",
+       "price": 7.5,
        "qty": 1,
        "offer": null,
        "pantry": true
       }
      ],
      "ingredients": [
-      "1 dåse tun i olie (drænet)",
-      "4-5 spsk. mayonnaise",
-      "lidt salt og peber",
-      "1 spsk. limesaft",
-      "1 sardin",
-      "½ rødløg",
-      "1 spsk. kapers",
-      "4 sandwichbrød",
-      "4 spsk. grøn pesto",
-      "2 avocadoer",
-      "3 tomater",
-      "3 spsk. syltede rødløg",
-      "Salt, peber",
-      "Evt. lidt citronskal",
-      "Evt. rucola eller spinat"
+      "400 g rugbrød uden kerner",
+      "4 dl vand",
+      "5 dl hvidt øl",
+      "1 godt nip salt",
+      "2 spsk. salt",
+      "¼ liter piskefløde",
+      "6 pasteuriserede æggeblommer",
+      "4 spsk. sukker"
      ],
-     "score": 2.16,
-     "saving": 1.09,
+     "score": 2.0,
+     "saving": 8.25,
      "offer_count": 1
     }
    ]
   },
   {
-   "day": "Onsdag",
+   "day": "Fredag",
    "options": [
-    {
-     "id": "aftensmad/fiskeretter/fiskefrikadeller",
-     "name": "Fiskefrikadeller",
-     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/fiskeretter/fiskefrikadeller/",
-     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:ca2c5d9a-9996-4350-94df-7403ee06c215",
-     "time": "30 min",
-     "minutes": 30,
-     "source": "Bilka opskrifter",
-     "kid": 3,
-     "family": "fisk",
-     "cost": 136.41,
-     "offer_share": 0.17,
-     "products": [
-      {
-       "id": "38018",
-       "name": "Dild",
-       "size": "1 stk",
-       "price": 10.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "79955",
-       "name": "Rapsolie",
-       "size": "1 l",
-       "price": 19.09,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "111016",
-       "name": "Mayonnaise",
-       "size": "400 g",
-       "price": 13.25,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "111003",
-       "name": "Sød fransk sennep",
-       "size": "400 g",
-       "price": 10.5,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "85163",
-       "name": "Creme fraiche 18% fedt øko",
-       "size": "200 g",
-       "price": 13.16,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "16868",
-       "name": "Fint salt m. jod",
-       "size": "1 kg",
-       "price": 5.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "93861",
-       "name": "Stødt sort peber",
-       "size": "65 g",
-       "price": 12.25,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "63861",
-       "name": "Karry",
-       "size": "90 g",
-       "price": 6.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "38636",
-       "name": "Citron",
-       "size": "1 stk",
-       "price": 5.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "18309",
-       "name": "Løg øko",
-       "size": "750 g",
-       "price": 14.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "37982",
-       "name": "Gulerødder øko",
-       "size": "1 kg",
-       "price": 15.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "110606",
-       "name": "Syltede agurker",
-       "size": "190 g",
-       "price": 20.0,
-       "qty": 1,
-       "offer": "Tilbud, før 24,95 kr",
-       "pantry": false,
-       "before": 24.95
-      },
-      {
-       "id": "37953",
-       "name": "Rødbeder øko",
-       "size": "1 kg",
-       "price": 14.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "18379",
-       "name": "Æbler",
-       "size": "1 stk",
-       "price": 2.75,
-       "qty": 1,
-       "offer": "Mix 10 for 25,00",
-       "pantry": false,
-       "multi": {
-        "n": 10,
-        "total": 25.0
-       }
-      },
-      {
-       "id": "170888",
-       "name": "Rosiner øko",
-       "size": "250 g",
-       "price": 16.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "93865",
-       "name": "Solsikkekerner",
-       "size": "400 g",
-       "price": 13.25,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      }
-     ],
-     "ingredients": [
-      "1 pakke fiskefars",
-      "Lidt ekstra frisk dild",
-      "3 spsk. olie til stegning",
-      "3 spsk. mayonnaise",
-      "1 spsk. sød sennep",
-      "3 spsk. creme fraiche",
-      "Salt og peber",
-      "1 tsk. karry",
-      "1 spsk. citronsaft",
-      "1 løg",
-      "1 gulerod",
-      "1 håndfuld pickles",
-      "3 gulerødder",
-      "1 rødbede",
-      "1 æble",
-      "1 håndfuld rosiner",
-      "1 håndfuld solsikkekerner",
-      "Lidt citronsaft",
-      "Servér evt. med rugbrød, citron og frisk dild"
-     ],
-     "score": 10.64,
-     "saving": 4.95,
-     "offer_count": 2
-    },
     {
      "id": "aftensmad/madpandekager/madpandekager",
      "name": "Madpandekager",
@@ -1565,17 +2590,17 @@
      "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:3d02e7b9-dc02-47b3-acca-c3174fbf8dee",
      "time": "30-40 min",
      "minutes": 40,
-     "source": "Bilka opskrifter",
+     "source": "Ugens madplan",
      "kid": 3,
      "family": "andet",
-     "cost": 227.88,
-     "offer_share": 0.07,
+     "cost": 227.47,
+     "offer_share": 0.04,
      "products": [
       {
        "id": "139804",
        "name": "Kyllingefilet tilsat 9% lage",
        "size": "450 g",
-       "price": 34.95,
+       "price": 37.95,
        "qty": 1,
        "offer": null,
        "pantry": false
@@ -1584,7 +2609,7 @@
        "id": "85163",
        "name": "Creme fraiche 18% fedt øko",
        "size": "200 g",
-       "price": 13.16,
+       "price": 13.75,
        "qty": 1,
        "offer": null,
        "pantry": false
@@ -1602,9 +2627,9 @@
        "id": "19997",
        "name": "Naturel flødeost 25% fedt",
        "size": "200 g",
-       "price": 15.0,
+       "price": 10.0,
        "qty": 1,
-       "offer": "Skarp pris",
+       "offer": "Skarp pris (avisen: Buko fløde- eller smelteost)",
        "pantry": false,
        "before": 24.95
       },
@@ -1666,7 +2691,7 @@
        "id": "40383",
        "name": "Mini romainesalat",
        "size": "1 stk",
-       "price": 15.0,
+       "price": 16.0,
        "qty": 1,
        "offer": null,
        "pantry": false
@@ -1775,9 +2800,166 @@
       "Salt og peber",
       "Evt. lidt chilimayo"
      ],
-     "score": 9.94,
-     "saving": 9.95,
+     "score": 10.38,
+     "saving": 14.95,
      "offer_count": 1
+    },
+    {
+     "id": "aftensmad/danske-retter/karbonader",
+     "name": "Karbonader",
+     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/danske-retter/karbonader/",
+     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:26b30edc-769c-401f-aae1-cde78d53047a",
+     "time": "35 min",
+     "minutes": 35,
+     "source": "Bilka opskrifter",
+     "kid": 3,
+     "family": "dansk",
+     "cost": 138.4,
+     "offer_share": 0.13,
+     "products": [
+      {
+       "id": "81498",
+       "name": "Hakket grisekød 8-12% fedt",
+       "size": "0.5 kg",
+       "price": 27.95,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "125887",
+       "name": "Økologiske æg S",
+       "size": "4 stk",
+       "price": 13.95,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "137133",
+       "name": "Rasp øko",
+       "size": "500 g",
+       "price": 16.25,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      },
+      {
+       "id": "65123",
+       "name": "Saltet smør",
+       "size": "200 g",
+       "price": 7.95,
+       "qty": 1,
+       "offer": "Skarp pris (avisen: Lurpak smør eller smørbar)",
+       "pantry": false,
+       "before": 21.95
+      },
+      {
+       "id": "89621",
+       "name": "Sødmælk 3,5% fedt",
+       "size": "500 ml",
+       "price": 8.95,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "82399",
+       "name": "Fine ærter",
+       "size": "700 g",
+       "price": 10.0,
+       "qty": 1,
+       "offer": "Skarp pris (avisen: Grøntsager)",
+       "pantry": false,
+       "before": 13.94
+      },
+      {
+       "id": "39729",
+       "name": "Grønne asparges i bundt",
+       "size": "250 g",
+       "price": 35.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "18309",
+       "name": "Løg øko",
+       "size": "750 g",
+       "price": 14.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "38178",
+       "name": "Persille",
+       "size": "1 stk",
+       "price": 10.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "16868",
+       "name": "Fint salt m. jod",
+       "size": "1 kg",
+       "price": 5.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      },
+      {
+       "id": "84121",
+       "name": "Minimælk 0,4% fedt",
+       "size": "1 l",
+       "price": 10.6,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "93861",
+       "name": "Stødt sort peber",
+       "size": "65 g",
+       "price": 12.25,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      },
+      {
+       "id": "17010",
+       "name": "Hvedemel",
+       "size": "2 kg",
+       "price": 9.95,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      }
+     ],
+     "ingredients": [
+      "500 g hakket svin",
+      "1 æg",
+      "1 løg",
+      "Godt med salt og peber",
+      "2/3 dl mel",
+      "1 dl mælk",
+      "2 æg",
+      "2 dl rasp",
+      "Salt, peber",
+      "1/2 dl olie eller smør til stegning",
+      "300 g kartofler",
+      "1 spsk. smør",
+      "1 spsk. mel",
+      "3 dl sødmælk",
+      "1 dl ærter (fra frost)",
+      "4 stk. grønne asparges",
+      "1 spsk. hakket persille",
+      "Godt med salt og peber"
+     ],
+     "score": 10.06,
+     "saving": 17.94,
+     "offer_count": 2
     },
     {
      "id": "aftensmad/gryderetter/boller-i-karry",
@@ -1946,164 +3128,34 @@
      "offer_count": 1
     },
     {
-     "id": "aftensmad/danske-retter/oellebroed",
-     "name": "Øllebrød",
-     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/danske-retter/oellebroed/",
-     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:fc984f35-7cba-43a9-908a-e7150c72c51e",
-     "time": "20 min",
-     "minutes": 20,
+     "id": "aftensmad/danske-retter/biksemad",
+     "name": "Biksemad",
+     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/danske-retter/biksemad/",
+     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:97e1e010-f876-4fc7-b78f-9cea8ad6ca4e",
+     "time": "40 min",
+     "minutes": 40,
      "source": "Bilka opskrifter",
      "kid": 0,
-     "family": "andet",
-     "cost": 43.15,
-     "offer_share": 0.35,
+     "family": "dansk",
+     "cost": 205.85,
+     "offer_share": 0.43,
      "products": [
       {
-       "id": "20844",
-       "name": "Mørkt rugbrød",
-       "size": "500 g",
-       "price": 5.95,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "16868",
-       "name": "Fint salt m. jod",
-       "size": "1 kg",
-       "price": 5.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "125823",
-       "name": "Piskefløde 38% fedt øko",
-       "size": "250 ml",
-       "price": 15.95,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "169300",
-       "name": "Pasteuriserede æggeblommer",
-       "size": "230 g",
-       "price": 15.0,
-       "qty": 1,
-       "offer": "Spar 8,25 (avisen: Dava æggeblommer, æggehvider eller helæg)",
-       "pantry": false,
-       "before": 23.25
-      },
-      {
-       "id": "40408",
-       "name": "Kongens Bryg Prima Mørkt Hvidtøl",
-       "size": "0.33 l",
-       "price": 6.25,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "81992",
-       "name": "Sukker",
-       "size": "1 kg",
-       "price": 7.5,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      }
-     ],
-     "ingredients": [
-      "400 g rugbrød uden kerner",
-      "4 dl vand",
-      "5 dl hvidt øl",
-      "1 godt nip salt",
-      "2 spsk. salt",
-      "¼ liter piskefløde",
-      "6 pasteuriserede æggeblommer",
-      "4 spsk. sukker"
-     ],
-     "score": 2.0,
-     "saving": 8.25,
-     "offer_count": 1
-    }
-   ]
-  },
-  {
-   "day": "Torsdag",
-   "options": [
-    {
-     "id": "aftensmad/pastaretter/one-pot-bolognese-med-oksekoed",
-     "name": "One pot bolognese med oksekød",
-     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/pastaretter/one-pot-bolognese-med-oksekoed/",
-     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fit,q_auto,f_auto,e_sharpen:1/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:e0d0e79f-87ae-482d-98c5-8c82ef142a2d",
-     "time": "30 min",
-     "minutes": 30,
-     "source": "Bilka opskrifter",
-     "kid": 3,
-     "family": "pasta",
-     "cost": 118.89,
-     "offer_share": 0.29,
-     "products": [
-      {
-       "id": "179676",
-       "name": "Bacon i tern",
-       "size": "500 g",
-       "price": 35.0,
-       "qty": 1,
-       "offer": "Skarp pris",
-       "pantry": false,
-       "before": 47.25
-      },
-      {
-       "id": "63753",
-       "name": "Squash øko",
-       "size": "1 stk",
-       "price": 9.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "37982",
-       "name": "Gulerødder øko",
-       "size": "1 kg",
-       "price": 15.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "166050",
-       "name": "Pasta Linguine",
-       "size": "500 g",
-       "price": 17.98,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "117029",
-       "name": "Grøntsagsbouillon",
-       "size": "100 g",
-       "price": 5.5,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "119482",
-       "name": "Hakkede tomater øko",
+       "id": "68599",
+       "name": "Gullasch",
        "size": "400 g",
-       "price": 6.91,
+       "price": 89.0,
        "qty": 1,
-       "offer": null,
-       "pantry": false
+       "offer": "Mix 2 for 149,00",
+       "pantry": false,
+       "multi": {
+        "n": 2,
+        "total": 149.0
+       }
       },
       {
-       "id": "129174",
-       "name": "Basilikum",
+       "id": "38178",
+       "name": "Persille",
        "size": "1 stk",
        "price": 10.0,
        "qty": 1,
@@ -2111,10 +3163,46 @@
        "pantry": false
       },
       {
-       "id": "129946",
-       "name": "Hvidløg øko",
-       "size": "100 g",
-       "price": 13.0,
+       "id": "106552",
+       "name": "Tomatketchup",
+       "size": "560 g",
+       "price": 15.5,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "93625",
+       "name": "Syltede cornichoner",
+       "size": "190 g",
+       "price": 11.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "151786",
+       "name": "Syltede rødbeder",
+       "size": "0.48 kg",
+       "price": 14.5,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "125887",
+       "name": "Økologiske æg S",
+       "size": "4 stk",
+       "price": 13.95,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "125811",
+       "name": "Saltet smør",
+       "size": "200 g",
+       "price": 9.95,
        "qty": 1,
        "offer": null,
        "pantry": false
@@ -2124,6 +3212,15 @@
        "name": "Løg",
        "size": "1 kg",
        "price": 12.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "63874",
+       "name": "Grillkrydderi",
+       "size": "97 g",
+       "price": 29.95,
        "qty": 1,
        "offer": null,
        "pantry": false
@@ -2148,73 +3245,149 @@
       }
      ],
      "ingredients": [
-      "500 g. Mesterhakket oksekød",
-      "1 løg",
-      "1 fed hvidløg",
-      "1 pk bacontern",
-      "250 g pasta",
-      "2 ds hakkede tomater",
-      "1 squash",
-      "2 store gulerødder",
-      "1 håndfuld frisk basilikum",
-      "Salt og peber",
-      "0,5 L grøntsagsbouillon",
-      "Forberedelsestid ca. 20 min.",
-      "Tilberedning ca. 10-15 min."
+      "800 g kartofler",
+      "400 g skært oksekød eller rester af en culottesteg eller lignende",
+      "3 løg",
+      "2 spsk. smør",
+      "Godt med salt og peber",
+      "4 æg",
+      "Salt, peber og grill krydderi",
+      "100 g syltede rødbeder",
+      "100 g cornichoner",
+      "6 spsk. ketchup",
+      "Lidt persille som pynt"
      ],
-     "score": 10.58,
-     "saving": 12.25,
+     "score": 1.66,
+     "saving": 0.0,
      "offer_count": 1
-    },
+    }
+   ]
+  },
+  {
+   "day": "Lørdag",
+   "options": [
     {
-     "id": "aftensmad/danske-retter/karbonader",
-     "name": "Karbonader",
-     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/danske-retter/karbonader/",
-     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:26b30edc-769c-401f-aae1-cde78d53047a",
-     "time": "35 min",
-     "minutes": 35,
+     "id": "aftensmad/pizza/kartoffelpizza",
+     "name": "Kartoffelpizza",
+     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/pizza/kartoffelpizza/",
+     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:bac1d9ee-05ec-4ca0-82d0-a72b5170835d",
+     "time": "25 min",
+     "minutes": 25,
      "source": "Bilka opskrifter",
      "kid": 3,
-     "family": "dansk",
-     "cost": 142.34,
-     "offer_share": 0.06,
+     "family": "pizza",
+     "cost": 52.9,
+     "offer_share": 0.0,
      "products": [
       {
-       "id": "81498",
-       "name": "Hakket grisekød 8-12% fedt",
-       "size": "0.5 kg",
-       "price": 27.95,
+       "id": "135617",
+       "name": "Mascarpone Italiano 42% fedt",
+       "size": "250 g",
+       "price": 19.95,
        "qty": 1,
        "offer": null,
        "pantry": false
       },
       {
-       "id": "125887",
-       "name": "Økologiske æg S",
-       "size": "4 stk",
-       "price": 13.95,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "137133",
-       "name": "Rasp øko",
+       "id": "138030",
+       "name": "Rødløg",
        "size": "500 g",
-       "price": 16.25,
+       "price": 8.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "38239",
+       "name": "Rosmarin øko",
+       "size": "1 stk",
+       "price": 17.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "41685",
+       "name": "Mozzarella 19% fedt",
+       "size": "125 g",
+       "price": 7.95,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "141864",
+       "name": "Flagesalt fra havet",
+       "size": "175 g",
+       "price": 24.95,
        "qty": 1,
        "offer": null,
        "pantry": true
       },
       {
-       "id": "65123",
+       "id": "63865",
+       "name": "Stødt sort peber",
+       "size": "100 g",
+       "price": 9.25,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      }
+     ],
+     "ingredients": [
+      "3-4 færdige pizzabunde",
+      "150 g mascarpone",
+      "4 kartofler",
+      "1 rødløg",
+      "1 lille håndfuld frisk rosmarin",
+      "3 kugler mozzarella",
+      "3 spsk. olivenolie",
+      "godt med flagesalt og peber",
+      "Du kan evt. tilberede en nem salat ved at blande fintsnittet spidskål, tynde strimler af gulerod, skiver af æble og en håndfuld friske urter. Top salaten med lidt citronsaft, en smule salt og et drys rosiner for ekstra smag."
+     ],
+     "score": 10.3,
+     "saving": 0.0,
+     "offer_count": 0
+    },
+    {
+     "id": "aftensmad/danske-retter/braendende-kaerlighed",
+     "name": "Brændende kærlighed",
+     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/danske-retter/braendende-kaerlighed/",
+     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:ae1ee330-afee-4df7-991e-bbc946c743e1",
+     "time": "40 min",
+     "minutes": 40,
+     "source": "Bilka opskrifter",
+     "kid": 3,
+     "family": "dansk",
+     "cost": 100.8,
+     "offer_share": 0.0,
+     "products": [
+      {
+       "id": "39150",
+       "name": "Kartofler øko",
+       "size": "1 kg",
+       "price": 15.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "18036",
+       "name": "Syltede rødbeder øko",
+       "size": "400 g",
+       "price": 19.95,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "125811",
        "name": "Saltet smør",
        "size": "200 g",
-       "price": 7.95,
+       "price": 9.95,
        "qty": 1,
-       "offer": "Skarp pris (avisen: Lurpak smør eller smørbar)",
-       "pantry": false,
-       "before": 21.95
+       "offer": null,
+       "pantry": false
       },
       {
        "id": "89621",
@@ -2226,19 +3399,19 @@
        "pantry": false
       },
       {
-       "id": "82399",
-       "name": "Fine ærter",
-       "size": "700 g",
-       "price": 13.94,
+       "id": "63865",
+       "name": "Stødt sort peber",
+       "size": "100 g",
+       "price": 9.25,
        "qty": 1,
        "offer": null,
-       "pantry": false
+       "pantry": true
       },
       {
-       "id": "39729",
-       "name": "Grønne asparges i bundt",
-       "size": "250 g",
-       "price": 35.0,
+       "id": "121068",
+       "name": "Bacon i tern",
+       "size": "200 g",
+       "price": 12.95,
        "qty": 1,
        "offer": null,
        "pantry": false
@@ -2262,6 +3435,15 @@
        "pantry": false
       },
       {
+       "id": "37998",
+       "name": "Purløg",
+       "size": "1 stk",
+       "price": 10.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
        "id": "16868",
        "name": "Fint salt m. jod",
        "size": "1 kg",
@@ -2269,58 +3451,22 @@
        "qty": 1,
        "offer": null,
        "pantry": true
-      },
-      {
-       "id": "84121",
-       "name": "Minimælk 0,4% fedt",
-       "size": "1 l",
-       "price": 10.6,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "93861",
-       "name": "Stødt sort peber",
-       "size": "65 g",
-       "price": 12.25,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "17010",
-       "name": "Hvedemel",
-       "size": "2 kg",
-       "price": 9.95,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
       }
      ],
      "ingredients": [
-      "500 g hakket svin",
-      "1 æg",
-      "1 løg",
-      "Godt med salt og peber",
-      "2/3 dl mel",
-      "1 dl mælk",
-      "2 æg",
-      "2 dl rasp",
-      "Salt, peber",
-      "1/2 dl olie eller smør til stegning",
-      "300 g kartofler",
-      "1 spsk. smør",
-      "1 spsk. mel",
-      "3 dl sødmælk",
-      "1 dl ærter (fra frost)",
-      "4 stk. grønne asparges",
-      "1 spsk. hakket persille",
-      "Godt med salt og peber"
+      "1 kg. kartofler",
+      "50 g. smør",
+      "1 dl. fløde eller mælk",
+      "Salt og peber",
+      "300 g. bacon",
+      "2 løg eller rødløg",
+      "Salt og peber",
+      "Syltede rødbeder",
+      "Persille og purløg"
      ],
-     "score": 9.92,
-     "saving": 14.0,
-     "offer_count": 1
+     "score": 9.8,
+     "saving": 0.0,
+     "offer_count": 0
     },
     {
      "id": "aftensmad/danske-retter/kylling-i-karry",
@@ -2515,530 +3661,27 @@
      "offer_count": 1
     },
     {
-     "id": "aftensmad/danske-retter/biksemad",
-     "name": "Biksemad",
-     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/danske-retter/biksemad/",
-     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:97e1e010-f876-4fc7-b78f-9cea8ad6ca4e",
+     "id": "aftensmad/danske-retter/risengroed",
+     "name": "Risengrød",
+     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/danske-retter/risengroed/",
+     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:091ebdf1-f3cb-466d-9f41-109ce74ef144",
      "time": "40 min",
      "minutes": 40,
      "source": "Bilka opskrifter",
      "kid": 0,
      "family": "dansk",
-     "cost": 205.85,
-     "offer_share": 0.43,
+     "cost": 30.55,
+     "offer_share": 0.33,
      "products": [
       {
-       "id": "68599",
-       "name": "Gullasch",
-       "size": "400 g",
-       "price": 89.0,
+       "id": "174602",
+       "name": "Grødris",
+       "size": "1000 g",
+       "price": 10.0,
        "qty": 1,
-       "offer": "Mix 2 for 149,00",
+       "offer": "Skarp pris (avisen: Grødris)",
        "pantry": false,
-       "multi": {
-        "n": 2,
-        "total": 149.0
-       }
-      },
-      {
-       "id": "38178",
-       "name": "Persille",
-       "size": "1 stk",
-       "price": 10.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "106552",
-       "name": "Tomatketchup",
-       "size": "560 g",
-       "price": 15.5,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "93625",
-       "name": "Syltede cornichoner",
-       "size": "190 g",
-       "price": 11.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "151786",
-       "name": "Syltede rødbeder",
-       "size": "0.48 kg",
-       "price": 14.5,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "125887",
-       "name": "Økologiske æg S",
-       "size": "4 stk",
-       "price": 13.95,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "125811",
-       "name": "Saltet smør",
-       "size": "200 g",
-       "price": 9.95,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "18305",
-       "name": "Løg",
-       "size": "1 kg",
-       "price": 12.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "63874",
-       "name": "Grillkrydderi",
-       "size": "97 g",
-       "price": 29.95,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "16868",
-       "name": "Fint salt m. jod",
-       "size": "1 kg",
-       "price": 5.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "93861",
-       "name": "Stødt sort peber",
-       "size": "65 g",
-       "price": 12.25,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      }
-     ],
-     "ingredients": [
-      "800 g kartofler",
-      "400 g skært oksekød eller rester af en culottesteg eller lignende",
-      "3 løg",
-      "2 spsk. smør",
-      "Godt med salt og peber",
-      "4 æg",
-      "Salt, peber og grill krydderi",
-      "100 g syltede rødbeder",
-      "100 g cornichoner",
-      "6 spsk. ketchup",
-      "Lidt persille som pynt"
-     ],
-     "score": 1.66,
-     "saving": 0.0,
-     "offer_count": 1
-    }
-   ]
-  },
-  {
-   "day": "Fredag",
-   "options": [
-    {
-     "id": "aftensmad/burger/fiskeburger",
-     "name": "Fiskeburger",
-     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/burger/fiskeburger/",
-     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:1d4159da-a674-4208-bd40-52e4e6b8db88",
-     "time": "35 min",
-     "minutes": 35,
-     "source": "Bilka opskrifter",
-     "kid": 3,
-     "family": "burger",
-     "cost": 188.11,
-     "offer_share": 0.26,
-     "products": [
-      {
-       "id": "103715",
-       "name": "Brioche burgerbolle",
-       "size": "200 g",
-       "price": 23.25,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "138509",
-       "name": "Grønlandske rejer i lage",
-       "size": "170 g",
-       "price": 39.0,
-       "qty": 1,
-       "offer": "Skarp pris (avisen: Grønlandske rejer, røget eller gravad laks)",
-       "pantry": false,
-       "before": 49.95
-      },
-      {
-       "id": "18518",
-       "name": "Icebergsalat",
-       "size": "1 stk",
-       "price": 10.0,
-       "qty": 1,
-       "offer": "Skarp pris",
-       "pantry": false,
-       "before": 13.0
-      },
-      {
-       "id": "61090",
-       "name": "Agurk øko",
-       "size": "1 stk",
-       "price": 12.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "38018",
-       "name": "Dild",
-       "size": "1 stk",
-       "price": 10.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "38236",
-       "name": "Rødløg øko",
-       "size": "500 g",
-       "price": 12.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "162820",
-       "name": "Lagereddike klar",
-       "size": "1 l",
-       "price": 6.75,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "81992",
-       "name": "Sukker",
-       "size": "1 kg",
-       "price": 7.5,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "63860",
-       "name": "Hele sort peber",
-       "size": "100 g",
-       "price": 10.95,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "85163",
-       "name": "Creme fraiche 18% fedt øko",
-       "size": "200 g",
-       "price": 13.16,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "111016",
-       "name": "Mayonnaise",
-       "size": "400 g",
-       "price": 13.25,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "38636",
-       "name": "Citron",
-       "size": "1 stk",
-       "price": 5.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "15200",
-       "name": "Dijonsennep",
-       "size": "370 g",
-       "price": 15.5,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "16868",
-       "name": "Fint salt m. jod",
-       "size": "1 kg",
-       "price": 5.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "93861",
-       "name": "Stødt sort peber",
-       "size": "65 g",
-       "price": 12.25,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "37998",
-       "name": "Purløg",
-       "size": "1 stk",
-       "price": 10.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "93625",
-       "name": "Syltede cornichoner",
-       "size": "190 g",
-       "price": 11.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "125887",
-       "name": "Økologiske æg S",
-       "size": "4 stk",
-       "price": 13.95,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "93864",
-       "name": "Paprika",
-       "size": "55 g",
-       "price": 15.25,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "17010",
-       "name": "Hvedemel",
-       "size": "2 kg",
-       "price": 9.95,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "79955",
-       "name": "Rapsolie",
-       "size": "1 l",
-       "price": 19.09,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      }
-     ],
-     "ingredients": [
-      "8 burgerboller",
-      "8 salatblade",
-      "1 agurk",
-      "200 rejer (i lage)",
-      "Lidt frisk dild",
-      "1 stort rødløg",
-      "1,5 dl eddike",
-      "0,5-1 dl vand",
-      "1/2 dl sukker",
-      "Evt. 1 tsk. peberkorn",
-      "1 dl creme fraiche",
-      "3 spsk. mayonnaise",
-      "1 spsk. citronsaft",
-      "1 tsk. sennep",
-      "1/2 tsk. salt + lidt peber",
-      "1 god håndfuld frisk dild, hakket",
-      "1 spsk. hakket purløg",
-      "1 spsk. hakket cornichoner",
-      "600-800 g torskeloins eller rødspættefileter",
-      "2 æg",
-      "1 dl pankorasp",
-      "Salt og peber",
-      "1 spsk. paprika",
-      "½ dl hvedemel",
-      "1 dl olie til stegning"
-     ],
-     "score": 10.32,
-     "saving": 13.95,
-     "offer_count": 2
-    },
-    {
-     "id": "aftensmad/danske-retter/braendende-kaerlighed",
-     "name": "Brændende kærlighed",
-     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/danske-retter/braendende-kaerlighed/",
-     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:ae1ee330-afee-4df7-991e-bbc946c743e1",
-     "time": "40 min",
-     "minutes": 40,
-     "source": "Bilka opskrifter",
-     "kid": 3,
-     "family": "dansk",
-     "cost": 100.8,
-     "offer_share": 0.0,
-     "products": [
-      {
-       "id": "39150",
-       "name": "Kartofler øko",
-       "size": "1 kg",
-       "price": 15.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "18036",
-       "name": "Syltede rødbeder øko",
-       "size": "400 g",
-       "price": 19.95,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "125811",
-       "name": "Saltet smør",
-       "size": "200 g",
-       "price": 9.95,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "89621",
-       "name": "Sødmælk 3,5% fedt",
-       "size": "500 ml",
-       "price": 8.95,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "63865",
-       "name": "Stødt sort peber",
-       "size": "100 g",
-       "price": 9.25,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "121068",
-       "name": "Bacon i tern",
-       "size": "200 g",
-       "price": 12.95,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "18309",
-       "name": "Løg øko",
-       "size": "750 g",
-       "price": 14.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "38178",
-       "name": "Persille",
-       "size": "1 stk",
-       "price": 10.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "37998",
-       "name": "Purløg",
-       "size": "1 stk",
-       "price": 10.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "16868",
-       "name": "Fint salt m. jod",
-       "size": "1 kg",
-       "price": 5.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      }
-     ],
-     "ingredients": [
-      "1 kg. kartofler",
-      "50 g. smør",
-      "1 dl. fløde eller mælk",
-      "Salt og peber",
-      "300 g. bacon",
-      "2 løg eller rødløg",
-      "Salt og peber",
-      "Syltede rødbeder",
-      "Persille og purløg"
-     ],
-     "score": 9.8,
-     "saving": 0.0,
-     "offer_count": 0
-    },
-    {
-     "id": "aftensmad/madpandekager/madvafler",
-     "name": "Madvafler",
-     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/madpandekager/madvafler/",
-     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:8d021e25-2370-4fa0-b7fe-bd01e24d09e3",
-     "time": "30-40 min",
-     "minutes": 40,
-     "source": "Bilka opskrifter",
-     "kid": 2,
-     "family": "andet",
-     "cost": 183.68,
-     "offer_share": 0.16,
-     "products": [
-      {
-       "id": "85163",
-       "name": "Creme fraiche 18% fedt øko",
-       "size": "200 g",
-       "price": 13.16,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "19990",
-       "name": "Smøreost naturel 21% fedt",
-       "size": "200 g",
-       "price": 10.0,
-       "qty": 1,
-       "offer": "Skarp pris (avisen: Philadelphia)",
-       "pantry": false,
-       "before": 22.95
+       "before": 18.25
       },
       {
        "id": "84121",
@@ -3050,444 +3693,10 @@
        "pantry": false
       },
       {
-       "id": "115245",
-       "name": "Kyllingebrystfilet",
-       "size": "280 g",
-       "price": 32.95,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "125811",
-       "name": "Saltet smør",
-       "size": "200 g",
-       "price": 9.95,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "82383",
-       "name": "Grahamsmel",
-       "size": "1 kg",
-       "price": 12.32,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "117123",
-       "name": "Syltede rødløg",
-       "size": "115 g",
-       "price": 19.75,
-       "qty": 1,
-       "offer": "Tilbud, før 20,84 kr",
-       "pantry": false,
-       "before": 20.84
-      },
-      {
-       "id": "38178",
-       "name": "Persille",
-       "size": "1 stk",
-       "price": 10.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "38636",
-       "name": "Citron",
-       "size": "1 stk",
-       "price": 5.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "37982",
-       "name": "Gulerødder øko",
-       "size": "1 kg",
-       "price": 15.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "53365",
-       "name": "Skrabeæg M/L",
-       "size": "10 stk",
-       "price": 31.95,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "16868",
-       "name": "Fint salt m. jod",
-       "size": "1 kg",
-       "price": 5.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "17010",
-       "name": "Hvedemel",
-       "size": "2 kg",
-       "price": 9.95,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "129946",
-       "name": "Hvidløg øko",
-       "size": "100 g",
-       "price": 13.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "93861",
-       "name": "Stødt sort peber",
-       "size": "65 g",
-       "price": 12.25,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      }
-     ],
-     "ingredients": [
-      "4 dl mælk",
-      "5 æg",
-      "1/2 tsk. salt",
-      "25 g smør + ekstra til stegning",
-      "200 g hvedemel",
-      "50 g grahamsmel",
-      "100 g flødeost naturel",
-      "½ fed hvidløg",
-      "1 spsk. hakket persille",
-      "Salt og peber",
-      "1 spsk. citronsaft",
-      "1 dl creme fraiche",
-      "½ lilla spidskål",
-      "1-2 gulerødder",
-      "250 g kylling",
-      "2 avocadoer",
-      "Salt og peber",
-      "3 spsk. syltede rødløg (færdigkøbt eller hjemmelavede*)",
-      "Ønsker du at lave de syltede rødløg selv, skal du starte med dette. Snit rødløg fint og kom i et glas. Varm eddike, vand og sukker i en gryde til sukkeret smelter. Hæld det over rødløgene og lad det trække i en times tid inden det bruges"
-     ],
-     "score": 7.12,
-     "saving": 14.04,
-     "offer_count": 2
-    },
-    {
-     "id": "aftensmad/gryderetter/shakshuka",
-     "name": "Shakshuka",
-     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/gryderetter/shakshuka/",
-     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:2ab214ad-a01a-4bd7-87ed-b0836b38a54c",
-     "time": "25-40 min",
-     "minutes": 40,
-     "source": "Ugens madplan",
-     "kid": 0,
-     "family": "andet",
-     "cost": 92.86,
-     "offer_share": 0.17,
-     "products": [
-      {
-       "id": "128315",
-       "name": "Puck salatost i blok 17% fedt",
-       "size": "200 g",
-       "price": 16.0,
-       "qty": 1,
-       "offer": "Tilbud, før 16,95 kr",
-       "pantry": false,
-       "before": 16.95
-      },
-      {
-       "id": "79955",
-       "name": "Rapsolie",
-       "size": "1 l",
-       "price": 19.09,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "125887",
-       "name": "Økologiske æg S",
-       "size": "4 stk",
-       "price": 13.95,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "18309",
-       "name": "Løg øko",
-       "size": "750 g",
-       "price": 14.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "129946",
-       "name": "Hvidløg øko",
-       "size": "100 g",
-       "price": 13.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "51061",
-       "name": "Peberfrugter røde",
-       "size": "1 stk",
-       "price": 9.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "119482",
-       "name": "Hakkede tomater øko",
-       "size": "400 g",
-       "price": 6.91,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "16868",
-       "name": "Fint salt m. jod",
-       "size": "1 kg",
-       "price": 5.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "93861",
-       "name": "Stødt sort peber",
-       "size": "65 g",
-       "price": 12.25,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "90178",
-       "name": "Paprika øko",
-       "size": "60 g",
-       "price": 12.89,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "38178",
-       "name": "Persille",
-       "size": "1 stk",
-       "price": 10.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "18359",
-       "name": "Forårsløg i bundt",
-       "size": "1 stk",
-       "price": 10.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      }
-     ],
-     "ingredients": [
-      "5 kartofler",
-      "3 spsk. olie til stegning",
-      "1 løg",
-      "2 fed hvidløg",
-      "½ gul peberfrugt og ½ rød peberfrugt",
-      "1 dåse hakket tomat",
-      "2 dl vand",
-      "½ dåse kidneybønner",
-      "Godt med salt, peber",
-      "1 tsk. paprika",
-      "1 tsk. stødt spidskommen",
-      "1 håndfuld feta/ salatost",
-      "3 æg",
-      "Lidt persille og forårsløg til toppen",
-      "Brød til servering."
-     ],
-     "score": 1.64,
-     "saving": 0.95,
-     "offer_count": 1
-    }
-   ]
-  },
-  {
-   "day": "Lørdag",
-   "options": [
-    {
-     "id": "aftensmad/pizza/kartoffelpizza",
-     "name": "Kartoffelpizza",
-     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/pizza/kartoffelpizza/",
-     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:bac1d9ee-05ec-4ca0-82d0-a72b5170835d",
-     "time": "25 min",
-     "minutes": 25,
-     "source": "Bilka opskrifter",
-     "kid": 3,
-     "family": "pizza",
-     "cost": 52.9,
-     "offer_share": 0.0,
-     "products": [
-      {
-       "id": "135617",
-       "name": "Mascarpone Italiano 42% fedt",
-       "size": "250 g",
-       "price": 19.95,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "138030",
-       "name": "Rødløg",
-       "size": "500 g",
-       "price": 8.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "38239",
-       "name": "Rosmarin øko",
-       "size": "1 stk",
-       "price": 17.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "41685",
-       "name": "Mozzarella 19% fedt",
-       "size": "125 g",
-       "price": 7.95,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "141864",
-       "name": "Flagesalt fra havet",
-       "size": "175 g",
-       "price": 24.95,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "63865",
-       "name": "Stødt sort peber",
-       "size": "100 g",
-       "price": 9.25,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      }
-     ],
-     "ingredients": [
-      "3-4 færdige pizzabunde",
-      "150 g mascarpone",
-      "4 kartofler",
-      "1 rødløg",
-      "1 lille håndfuld frisk rosmarin",
-      "3 kugler mozzarella",
-      "3 spsk. olivenolie",
-      "godt med flagesalt og peber",
-      "Du kan evt. tilberede en nem salat ved at blande fintsnittet spidskål, tynde strimler af gulerod, skiver af æble og en håndfuld friske urter. Top salaten med lidt citronsaft, en smule salt og et drys rosiner for ekstra smag."
-     ],
-     "score": 10.3,
-     "saving": 0.0,
-     "offer_count": 0
-    },
-    {
-     "id": "aftensmad/danske-retter/hakkeboef-med-bloede-loeg-og-kartofler",
-     "name": "Hakkebøf med bløde løg og kartofler",
-     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/danske-retter/hakkeboef-med-bloede-loeg-og-kartofler/",
-     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:03f73468-1b27-435a-bc8f-ef65c4d319b2",
-     "time": "40 min",
-     "minutes": 40,
-     "source": "Bilka opskrifter",
-     "kid": 3,
-     "family": "dansk",
-     "cost": 116.4,
-     "offer_share": 0.0,
-     "products": [
-      {
-       "id": "180520",
-       "name": "Hakket oksekød 8-12% fedt",
-       "size": "0.4 kg",
-       "price": 44.95,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "151786",
-       "name": "Syltede rødbeder",
-       "size": "0.48 kg",
-       "price": 14.5,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "18364",
-       "name": "Agurk",
-       "size": "1 stk",
-       "price": 10.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "18305",
-       "name": "Løg",
-       "size": "1 kg",
-       "price": 12.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "125811",
-       "name": "Saltet smør",
-       "size": "200 g",
-       "price": 9.95,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "87500",
-       "name": "Balsamicoeddike",
-       "size": "250 ml",
-       "price": 9.95,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "162820",
-       "name": "Lagereddike klar",
-       "size": "1 l",
-       "price": 6.75,
+       "id": "64460",
+       "name": "Stødt kanel",
+       "size": "70 g",
+       "price": 8.5,
        "qty": 1,
        "offer": null,
        "pantry": true
@@ -3502,33 +3711,6 @@
        "pantry": true
       },
       {
-       "id": "110567",
-       "name": "Kulør",
-       "size": "200 ml",
-       "price": 10.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "132804",
-       "name": "Piskefløde 36% fedt",
-       "size": "250 ml",
-       "price": 15.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "17010",
-       "name": "Hvedemel",
-       "size": "2 kg",
-       "price": 9.95,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
        "id": "16868",
        "name": "Fint salt m. jod",
        "size": "1 kg",
@@ -3538,329 +3720,24 @@
        "pantry": true
       },
       {
-       "id": "93861",
-       "name": "Stødt sort peber",
-       "size": "65 g",
-       "price": 12.25,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      }
-     ],
-     "ingredients": [
-      "300 g kartofler",
-      "1 dl eddike",
-      "4 spsk. sukker",
-      "½ agurk",
-      "2 store løg",
-      "2 spsk. smør",
-      "1 spsk. balsamicoeddike",
-      "Salt, peber",
-      "400 g hakket oksekød",
-      "Salt og peber",
-      "8 skiver syltede rødbeder",
-      "1 spsk. smør",
-      "1 spsk. mel",
-      "1 dl kogevand fra kartoflerne",
-      "1 dl fløde",
-      "Salt og peber",
-      "½ tsk. kulør",
-      "1 spsk. eddike",
-      "Salt og peber til servering"
-     ],
-     "score": 9.8,
-     "saving": 0.0,
-     "offer_count": 0
-    },
-    {
-     "id": "aftensmad/sandwiches-pita-og-wraps/pita/kartoffelwrap",
-     "name": "Kartoffelwrap",
-     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/sandwiches-pita-og-wraps/pita/kartoffelwrap/",
-     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fit,q_auto,f_auto,e_sharpen:1/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:339eba53-a3c8-44d1-bddd-0ed80939b351",
-     "time": "30 min",
-     "minutes": 30,
-     "source": "Bilka opskrifter",
-     "kid": 2,
-     "family": "tex-mex",
-     "cost": 46.85,
-     "offer_share": 0.0,
-     "products": [
-      {
-       "id": "140787",
-       "name": "Revet mozzarella 22% fedt",
-       "size": "200 g",
-       "price": 14.35,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "85235",
-       "name": "Basilikumspesto",
-       "size": "190 g",
-       "price": 11.5,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "50956",
-       "name": "Rucola salat øko",
-       "size": "75 g",
-       "price": 10.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "138030",
-       "name": "Rødløg",
-       "size": "500 g",
-       "price": 8.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "18380",
-       "name": "Tomater",
-       "size": "1 stk",
-       "price": 3.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      }
-     ],
-     "ingredients": [
-      "Ca. 2 kartofler",
-      "1 lille håndfuld revet ost",
-      "Salt og peber",
-      "1 tsk pesto",
-      "Lidt ruccola",
-      "1/2 avocado",
-      "Lidt rødløg",
-      "1/2 tomat"
-     ],
-     "score": 7.0,
-     "saving": 0.0,
-     "offer_count": 0
-    },
-    {
-     "id": "aftensmad/asiatiske-retter/butter-chicken",
-     "name": "Butter chicken",
-     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/asiatiske-retter/butter-chicken/",
-     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:f8208ae8-8dfe-45e7-9515-94f60881dba3",
-     "time": "60 min",
-     "minutes": 60,
-     "source": "Bilka opskrifter",
-     "kid": 1,
-     "family": "kylling",
-     "cost": 285.76,
-     "offer_share": 0.04,
-     "products": [
-      {
-       "id": "169794",
-       "name": "Kyllingebrystfilet",
-       "size": "650 g",
-       "price": 64.95,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "125823",
-       "name": "Piskefløde 38% fedt øko",
-       "size": "250 ml",
-       "price": 15.95,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "84585",
-       "name": "Græsk yoghurt 10% fedt øko",
-       "size": "400 g",
-       "price": 20.5,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "174934",
-       "name": "Naanbrød m. hvidløg og koriander",
-       "size": "2",
-       "price": 12.0,
-       "qty": 1,
-       "offer": "Spar 1,95 (avisen: Majskager 4-pak, Toffee pops eller Mcvities tarteltes biscuits)",
-       "pantry": false,
-       "before": 13.95
-      },
-      {
-       "id": "39426",
-       "name": "Ingefær øko",
-       "size": "200 g",
-       "price": 15.5,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "125811",
-       "name": "Saltet smør",
+       "id": "119961",
+       "name": "Smørbar",
        "size": "200 g",
        "price": 9.95,
        "qty": 1,
        "offer": null,
        "pantry": false
-      },
-      {
-       "id": "18309",
-       "name": "Løg øko",
-       "size": "750 g",
-       "price": 14.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "93855",
-       "name": "Stødt koriander",
-       "size": "50 g",
-       "price": 10.25,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "18279",
-       "name": "Blomkål",
-       "size": "1 stk",
-       "price": 18.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "119482",
-       "name": "Hakkede tomater øko",
-       "size": "400 g",
-       "price": 6.91,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "81992",
-       "name": "Sukker",
-       "size": "1 kg",
-       "price": 7.5,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "41679",
-       "name": "Basmatiris øko",
-       "size": "1 kg",
-       "price": 32.25,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "51128",
-       "name": "Koriander øko",
-       "size": "1 stk",
-       "price": 17.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "93849",
-       "name": "Stødt gurkemeje",
-       "size": "65 g",
-       "price": 12.5,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "63865",
-       "name": "Stødt sort peber",
-       "size": "100 g",
-       "price": 9.25,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "129946",
-       "name": "Hvidløg øko",
-       "size": "100 g",
-       "price": 13.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "174750",
-       "name": "Chilipulver",
-       "size": "60 g",
-       "price": 11.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "93853",
-       "name": "Stødt kardemomme",
-       "size": "30 g",
-       "price": 12.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "16868",
-       "name": "Fint salt m. jod",
-       "size": "1 kg",
-       "price": 5.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
       }
      ],
      "ingredients": [
-      "1,5 dl græsk yoghurt",
-      "2 fed hvidløg",
-      "10 g frisk ingefær",
-      "2 tsk. garam masala",
-      "½ tsk. gurkemeje",
-      "1 tsk. stødt spidskommen",
-      "⅓ tsk. chilipulver",
-      "½ tsk stødt kardemomme",
-      "1 tsk. salt og lidt peber",
-      "600 g. kyllingebryst",
-      "50 g smør",
-      "2 løg",
-      "1 fed hvidløg",
-      "10 g frisk ingefær",
-      "1 tsk. garam masala",
-      "1 tsk. stødt koriander",
-      "1 tsk. stødt spidskommen",
-      "200 g. blomkål",
-      "1 dåse hakket tomat",
-      "¼ liter piskefløde",
-      "1 tsk. sukker",
-      "Smag til med salt og peber",
-      "Ris",
-      "Frisk koriander",
-      "Yoghurt",
-      "Naanbrød"
+      "3 dl vand",
+      "2,5 dl grødris",
+      "1 liter mælk",
+      "1 lille tsk. salt",
+      "Kanelsukker + smør til servering"
      ],
-     "score": 1.38,
-     "saving": 1.95,
+     "score": 1.46,
+     "saving": 8.25,
      "offer_count": 1
     }
    ]
@@ -4038,46 +3915,35 @@
      "offer_count": 1
     },
     {
-     "id": "aftensmad/sandwiches-pita-og-wraps/pita/wraps-med-kylling",
-     "name": "Wraps med kylling",
-     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/sandwiches-pita-og-wraps/pita/wraps-med-kylling/",
-     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:88175400-79ed-4d18-be5f-2f1c0daebc99",
-     "time": "25 min",
-     "minutes": 25,
+     "id": "aftensmad/danske-retter/hakkeboef-med-bloede-loeg-og-kartofler",
+     "name": "Hakkebøf med bløde løg og kartofler",
+     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/danske-retter/hakkeboef-med-bloede-loeg-og-kartofler/",
+     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:03f73468-1b27-435a-bc8f-ef65c4d319b2",
+     "time": "40 min",
+     "minutes": 40,
      "source": "Bilka opskrifter",
-     "kid": 2,
-     "family": "kylling",
-     "cost": 179.86,
-     "offer_share": 0.18,
+     "kid": 3,
+     "family": "dansk",
+     "cost": 116.4,
+     "offer_share": 0.0,
      "products": [
       {
-       "id": "115245",
-       "name": "Kyllingebrystfilet",
-       "size": "280 g",
-       "price": 32.95,
+       "id": "180520",
+       "name": "Hakket oksekød 8-12% fedt",
+       "size": "0.4 kg",
+       "price": 44.95,
        "qty": 1,
        "offer": null,
        "pantry": false
       },
       {
-       "id": "17226",
-       "name": "Tortillas store",
-       "size": "6 x 61.83 g",
-       "price": 22.0,
+       "id": "151786",
+       "name": "Syltede rødbeder",
+       "size": "0.48 kg",
+       "price": 14.5,
        "qty": 1,
-       "offer": "Tilbud, før 24,95 kr",
-       "pantry": false,
-       "before": 24.95
-      },
-      {
-       "id": "18518",
-       "name": "Icebergsalat",
-       "size": "1 stk",
-       "price": 10.0,
-       "qty": 1,
-       "offer": "Skarp pris",
-       "pantry": false,
-       "before": 13.0
+       "offer": null,
+       "pantry": false
       },
       {
        "id": "18364",
@@ -4089,73 +3955,73 @@
        "pantry": false
       },
       {
-       "id": "18380",
-       "name": "Tomater",
-       "size": "1 stk",
-       "price": 3.0,
+       "id": "18305",
+       "name": "Løg",
+       "size": "1 kg",
+       "price": 12.0,
        "qty": 1,
        "offer": null,
        "pantry": false
       },
       {
-       "id": "18301",
-       "name": "Modne avocadoer",
-       "size": "3 stk",
-       "price": 30.0,
+       "id": "125811",
+       "name": "Saltet smør",
+       "size": "200 g",
+       "price": 9.95,
        "qty": 1,
        "offer": null,
        "pantry": false
       },
       {
-       "id": "138030",
-       "name": "Rødløg",
-       "size": "500 g",
-       "price": 8.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "111016",
-       "name": "Mayonnaise",
-       "size": "400 g",
-       "price": 13.25,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "106552",
-       "name": "Tomatketchup",
-       "size": "560 g",
-       "price": 15.5,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "79955",
-       "name": "Rapsolie",
-       "size": "1 l",
-       "price": 19.09,
+       "id": "87500",
+       "name": "Balsamicoeddike",
+       "size": "250 ml",
+       "price": 9.95,
        "qty": 1,
        "offer": null,
        "pantry": true
       },
       {
-       "id": "85163",
-       "name": "Creme fraiche 18% fedt øko",
-       "size": "200 g",
-       "price": 13.16,
+       "id": "162820",
+       "name": "Lagereddike klar",
+       "size": "1 l",
+       "price": 6.75,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      },
+      {
+       "id": "81992",
+       "name": "Sukker",
+       "size": "1 kg",
+       "price": 7.5,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      },
+      {
+       "id": "110567",
+       "name": "Kulør",
+       "size": "200 ml",
+       "price": 10.0,
        "qty": 1,
        "offer": null,
        "pantry": false
       },
       {
-       "id": "111003",
-       "name": "Sød fransk sennep",
-       "size": "400 g",
-       "price": 10.5,
+       "id": "132804",
+       "name": "Piskefløde 36% fedt",
+       "size": "250 ml",
+       "price": 15.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "17010",
+       "name": "Hvedemel",
+       "size": "2 kg",
+       "price": 9.95,
        "qty": 1,
        "offer": null,
        "pantry": true
@@ -4177,216 +4043,125 @@
        "qty": 1,
        "offer": null,
        "pantry": true
-      },
-      {
-       "id": "63864",
-       "name": "Sød paprika",
-       "size": "100 g",
-       "price": 6.75,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "93851",
-       "name": "Hvidløgspulver",
-       "size": "75 g",
-       "price": 13.5,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "174750",
-       "name": "Chilipulver",
-       "size": "60 g",
-       "price": 11.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "93625",
-       "name": "Syltede cornichoner",
-       "size": "190 g",
-       "price": 11.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
       }
      ],
      "ingredients": [
-      "280 g kyllingebryst",
-      "2 spsk. olie til stegning",
-      "Lidt salt, peber og grillkrydderi",
-      "4-6 store wraps",
-      "1/2 iceberg salathoved eller hjertesalat",
-      "1 agurk",
-      "3 tomater",
-      "1 avocado",
-      "1 rødløg",
-      "1 god spsk. mayonnaise",
-      "1 lille spsk. ketchup",
-      "1 god spsk. creme fraiche",
-      "1 tsk. sød sennep",
-      "godt med salt og peber",
-      "1/2 tsk. paprika",
-      "1/2 tsk. hvidløgspulver",
-      "1 nip chilipulver",
-      "1 stor cornichon, finthakket"
+      "300 g kartofler",
+      "1 dl eddike",
+      "4 spsk. sukker",
+      "½ agurk",
+      "2 store løg",
+      "2 spsk. smør",
+      "1 spsk. balsamicoeddike",
+      "Salt, peber",
+      "400 g hakket oksekød",
+      "Salt og peber",
+      "8 skiver syltede rødbeder",
+      "1 spsk. smør",
+      "1 spsk. mel",
+      "1 dl kogevand fra kartoflerne",
+      "1 dl fløde",
+      "Salt og peber",
+      "½ tsk. kulør",
+      "1 spsk. eddike",
+      "Salt og peber til servering"
      ],
-     "score": 7.66,
-     "saving": 5.95,
-     "offer_count": 2
+     "score": 9.8,
+     "saving": 0.0,
+     "offer_count": 0
     },
     {
-     "id": "aftensmad/pastaretter/gnocchi-med-salsiccia",
-     "name": "Gnocchi med salsiccia",
-     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/pastaretter/gnocchi-med-salsiccia/",
-     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:a375713e-4bd8-436d-893a-051115153668",
-     "time": "20 min",
-     "minutes": 20,
+     "id": "aftensmad/madpandekager/madvafler",
+     "name": "Madvafler",
+     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/madpandekager/madvafler/",
+     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:8d021e25-2370-4fa0-b7fe-bd01e24d09e3",
+     "time": "30-40 min",
+     "minutes": 40,
      "source": "Bilka opskrifter",
-     "kid": 1,
-     "family": "pasta",
-     "cost": 109.15,
-     "offer_share": 0.14,
+     "kid": 2,
+     "family": "andet",
+     "cost": 186.27,
+     "offer_share": 0.17,
      "products": [
       {
-       "id": "142264",
-       "name": "Gnocchi",
-       "size": "500 g",
-       "price": 17.25,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "40189",
-       "name": "Broccoli øko",
-       "size": "1 stk",
-       "price": 18.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "129946",
-       "name": "Hvidløg øko",
-       "size": "100 g",
-       "price": 13.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "89526",
-       "name": "Haricots verts øko",
-       "size": "450 g",
-       "price": 13.95,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "128867",
-       "name": "Fine ærter øko",
-       "size": "400 g",
-       "price": 13.95,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "38740",
-       "name": "Citroner øko",
-       "size": "500 g",
-       "price": 18.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "19997",
-       "name": "Naturel flødeost 25% fedt",
+       "id": "85163",
+       "name": "Creme fraiche 18% fedt øko",
        "size": "200 g",
-       "price": 15.0,
+       "price": 13.75,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "19990",
+       "name": "Smøreost naturel 21% fedt",
+       "size": "200 g",
+       "price": 12.0,
        "qty": 1,
        "offer": "Skarp pris",
        "pantry": false,
-       "before": 24.95
+       "before": 22.95
       },
       {
-       "id": "16868",
-       "name": "Fint salt m. jod",
+       "id": "84121",
+       "name": "Minimælk 0,4% fedt",
+       "size": "1 l",
+       "price": 10.6,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "115245",
+       "name": "Kyllingebrystfilet",
+       "size": "280 g",
+       "price": 32.95,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "125811",
+       "name": "Saltet smør",
+       "size": "200 g",
+       "price": 9.95,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "82383",
+       "name": "Grahamsmel",
        "size": "1 kg",
+       "price": 12.32,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "117123",
+       "name": "Syltede rødløg",
+       "size": "115 g",
+       "price": 19.75,
+       "qty": 1,
+       "offer": "Tilbud, før 20,84 kr",
+       "pantry": false,
+       "before": 20.84
+      },
+      {
+       "id": "38178",
+       "name": "Persille",
+       "size": "1 stk",
+       "price": 10.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "38636",
+       "name": "Citron",
+       "size": "1 stk",
        "price": 5.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "63865",
-       "name": "Stødt sort peber",
-       "size": "100 g",
-       "price": 9.25,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      }
-     ],
-     "ingredients": [
-      "200 g salsiccia i tern",
-      "400 g gnocchi",
-      "200 g broccoli",
-      "2 fed hvidløg",
-      "150 g grønne bønner (fra frost)",
-      "150 g ærter (fra frost)",
-      "Citronskal fra 1 øko citron",
-      "150 g flødeost naturel",
-      "1,5 dl vand",
-      "Godt med salt og peber"
-     ],
-     "score": 4.58,
-     "saving": 9.95,
-     "offer_count": 1
-    },
-    {
-     "id": "aftensmad/gryderetter/kikaertegryde",
-     "name": "Kikærtegryde",
-     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/gryderetter/kikaertegryde/",
-     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:72f62363-cb81-4057-9cf3-b459f87a1962",
-     "time": "35-40 min",
-     "minutes": 40,
-     "source": "Ugens madplan",
-     "kid": 0,
-     "family": "andet",
-     "cost": 154.02,
-     "offer_share": 0.0,
-     "products": [
-      {
-       "id": "85491",
-       "name": "Kikærter øko",
-       "size": "240 g",
-       "price": 7.86,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "17317",
-       "name": "Kokosmælk",
-       "size": "400 ml",
-       "price": 9.5,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "93951",
-       "name": "Røde splitlinser øko",
-       "size": "400 g",
-       "price": 20.0,
        "qty": 1,
        "offer": null,
        "pantry": false
@@ -4401,73 +4176,10 @@
        "pantry": false
       },
       {
-       "id": "18309",
-       "name": "Løg øko",
-       "size": "750 g",
-       "price": 14.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "129946",
-       "name": "Hvidløg øko",
-       "size": "100 g",
-       "price": 13.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "39426",
-       "name": "Ingefær øko",
-       "size": "200 g",
-       "price": 15.5,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "119482",
-       "name": "Hakkede tomater øko",
-       "size": "400 g",
-       "price": 6.91,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "51061",
-       "name": "Peberfrugter røde",
-       "size": "1 stk",
-       "price": 9.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "37993",
-       "name": "Rød chili øko",
-       "size": "70 g",
-       "price": 16.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": false
-      },
-      {
-       "id": "79955",
-       "name": "Rapsolie",
-       "size": "1 l",
-       "price": 19.09,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "93855",
-       "name": "Stødt koriander",
-       "size": "50 g",
-       "price": 10.25,
+       "id": "53365",
+       "name": "Skrabeæg M/L",
+       "size": "10 stk",
+       "price": 31.95,
        "qty": 1,
        "offer": null,
        "pantry": false
@@ -4482,6 +4194,135 @@
        "pantry": true
       },
       {
+       "id": "17010",
+       "name": "Hvedemel",
+       "size": "2 kg",
+       "price": 9.95,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      },
+      {
+       "id": "129946",
+       "name": "Hvidløg øko",
+       "size": "100 g",
+       "price": 13.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "93861",
+       "name": "Stødt sort peber",
+       "size": "65 g",
+       "price": 12.25,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      }
+     ],
+     "ingredients": [
+      "4 dl mælk",
+      "5 æg",
+      "1/2 tsk. salt",
+      "25 g smør + ekstra til stegning",
+      "200 g hvedemel",
+      "50 g grahamsmel",
+      "100 g flødeost naturel",
+      "½ fed hvidløg",
+      "1 spsk. hakket persille",
+      "Salt og peber",
+      "1 spsk. citronsaft",
+      "1 dl creme fraiche",
+      "½ lilla spidskål",
+      "1-2 gulerødder",
+      "250 g kylling",
+      "2 avocadoer",
+      "Salt og peber",
+      "3 spsk. syltede rødløg (færdigkøbt eller hjemmelavede*)",
+      "Ønsker du at lave de syltede rødløg selv, skal du starte med dette. Snit rødløg fint og kom i et glas. Varm eddike, vand og sukker i en gryde til sukkeret smelter. Hæld det over rødløgene og lad det trække i en times tid inden det bruges"
+     ],
+     "score": 7.14,
+     "saving": 12.04,
+     "offer_count": 2
+    },
+    {
+     "id": "aftensmad/pizza/flammkuchen",
+     "name": "Flammkuchen",
+     "url": "https://www.bilkatogo.dk/inspiration/opskrifter/aftensmad/pizza/flammkuchen/",
+     "image": "https://digitalassets.sallinggroup.com/image/upload/w_1000,dpr_1,c_fill,q_auto,f_auto/t_DigitalAiLogo/external_content_providers/magnolia/next/jcr:80cf9558-6c98-48a3-b77c-71b9b6b82650",
+     "time": "20 min",
+     "minutes": 20,
+     "source": "Bilka opskrifter",
+     "kid": 0,
+     "family": "pizza",
+     "cost": 99.05,
+     "offer_share": 0.0,
+     "products": [
+      {
+       "id": "92082",
+       "name": "Bacon i skiver",
+       "size": "300 g",
+       "price": 19.95,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "109707",
+       "name": "Champignon",
+       "size": "400 g",
+       "price": 20.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "85163",
+       "name": "Creme fraiche 18% fedt øko",
+       "size": "200 g",
+       "price": 13.75,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "140787",
+       "name": "Revet mozzarella 22% fedt",
+       "size": "200 g",
+       "price": 14.35,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "138030",
+       "name": "Rødløg",
+       "size": "500 g",
+       "price": 8.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "38178",
+       "name": "Persille",
+       "size": "1 stk",
+       "price": 10.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": false
+      },
+      {
+       "id": "79955",
+       "name": "Rapsolie",
+       "size": "1 l",
+       "price": 19.09,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
+      },
+      {
        "id": "93861",
        "name": "Stødt sort peber",
        "size": "65 g",
@@ -4491,44 +4332,35 @@
        "pantry": true
       },
       {
-       "id": "63861",
-       "name": "Karry",
-       "size": "90 g",
-       "price": 6.0,
-       "qty": 1,
-       "offer": null,
-       "pantry": true
-      },
-      {
-       "id": "51128",
-       "name": "Koriander øko",
-       "size": "1 stk",
-       "price": 17.0,
+       "id": "129946",
+       "name": "Hvidløg øko",
+       "size": "100 g",
+       "price": 13.0,
        "qty": 1,
        "offer": null,
        "pantry": false
+      },
+      {
+       "id": "16868",
+       "name": "Fint salt m. jod",
+       "size": "1 kg",
+       "price": 5.0,
+       "qty": 1,
+       "offer": null,
+       "pantry": true
       }
      ],
      "ingredients": [
-      "200 g kartofler",
-      "2 gulerødder",
-      "1 løg",
-      "2 fed hvidløg",
-      "3 cm frisk ingefær",
-      "1 rød peberfrugt",
-      "1/2 rød chili",
+      "450 g. bacon",
+      "250 g champignon",
+      "4 fed hvidløg",
       "3 spsk. olie til stegning",
-      "1 spsk. stødt spidskommen",
-      "1 tsk. stødt koriander",
-      "1 tsk. salt + lidt peber",
-      "1 tsk. karry",
-      "1 dåse kikærter (400 ml)",
-      "1 dåse hakket tomat (400 ml)",
-      "1 dåse kokosmælk (400 ml)",
-      "2 dl røde linser (målt i tørvægt)",
-      "3 dl vand",
-      "Ris",
-      "Urter"
+      "3 færdigbagte pizzabunde",
+      "1,5 dl creme fraiche",
+      "salt og peber",
+      "50 g valgfri ost, evt. aged havarti",
+      "1 rødløg",
+      "Evt. frisk basilikum eller persille"
      ],
      "score": 1.3,
      "saving": 0.0,
@@ -4574,7 +4406,14 @@
      "name": "Solsikkerugbrød",
      "size": "950 g",
      "price": 8.0,
-     "offer": "Spar 18,50 (avisen: Schulstad brød)"
+     "offer": "Skarp pris (avisen: Schulstad brød)"
+    },
+    {
+     "id": "38932",
+     "name": "Gulerodsrugbrød",
+     "size": "925 g",
+     "price": 8.0,
+     "offer": "Skarp pris (avisen: Schulstad brød)"
     },
     {
      "id": "63813",
@@ -4582,13 +4421,6 @@
      "size": "750 g",
      "price": 24.0,
      "offer": "Tilbud, før 26,50 kr"
-    },
-    {
-     "id": "174557",
-     "name": "Kernerugbrød",
-     "size": "1080 g",
-     "price": 25.95,
-     "offer": null
     }
    ]
   },
@@ -4611,10 +4443,10 @@
      "offer": "Skarp pris (avisen: Lurpak smør eller smørbar)"
     },
     {
-     "id": "19721",
-     "name": "Smørbar",
+     "id": "125811",
+     "name": "Saltet smør",
      "size": "200 g",
-     "price": 20.95,
+     "price": 9.95,
      "offer": null
     }
    ]
@@ -4627,21 +4459,21 @@
      "id": "40258",
      "name": "Frilandsæg S/M/L",
      "size": "10 stk",
-     "price": 22.0,
-     "offer": "Skarp pris (avisen: Dava danske frilandsæg)"
+     "price": 35.0,
+     "offer": "Tilbud, før 40,95 kr"
+    },
+    {
+     "id": "53366",
+     "name": "Økologiske æg M/L",
+     "size": "10 stk",
+     "price": 41.95,
+     "offer": null
     },
     {
      "id": "85325",
      "name": "Skrabeæg S/M",
      "size": "15 stk",
-     "price": 26.0,
-     "offer": "Skarp pris"
-    },
-    {
-     "id": "53365",
-     "name": "Skrabeæg M/L",
-     "size": "10 stk",
-     "price": 31.95,
+     "price": 45.25,
      "offer": null
     }
    ]
@@ -4658,17 +4490,17 @@
      "offer": "Mix 10 for 25,00"
     },
     {
-     "id": "75836",
-     "name": "Bananer 6 pak øko",
-     "size": "6 stk",
-     "price": 12.0,
-     "offer": "Skarp pris"
-    },
-    {
      "id": "72008",
      "name": "Bananer 4 pak øko",
      "size": "4 stk",
      "price": 10.0,
+     "offer": null
+    },
+    {
+     "id": "75836",
+     "name": "Bananer 6 pak øko",
+     "size": "6 stk",
+     "price": 19.0,
      "offer": null
     }
    ]
@@ -4677,6 +4509,13 @@
    "search": "agurk",
    "qty": 2,
    "choices": [
+    {
+     "id": "71729",
+     "name": "Skoleagurker 3 pak",
+     "size": "3 stk",
+     "price": 13.0,
+     "offer": "Mix 3 for 35,00"
+    },
     {
      "id": "18364",
      "name": "Agurk",
@@ -4689,13 +4528,6 @@
      "name": "Agurk øko",
      "size": "1 stk",
      "price": 12.0,
-     "offer": null
-    },
-    {
-     "id": "71728",
-     "name": "Agurk øko",
-     "size": "1 stk",
-     "price": 18.0,
      "offer": null
     }
    ]
